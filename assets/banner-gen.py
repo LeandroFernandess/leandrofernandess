@@ -173,11 +173,11 @@ def chip(x, cy, label, count, k):
             f'<rect class="bn-on-{k}" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h}" rx="9" fill="none" stroke="#22D3EE" stroke-opacity=".55"/>'
             f'<circle cx="{x + 9.5:.1f}" cy="{cy}" r="2.8" fill="#2A3B46"/>'
             f'<circle class="bn-on-{k}" cx="{x + 9.5:.1f}" cy="{cy}" r="2.8" fill="#22D3EE" filter="url(#bnGlowS)"/>'
-            f'<text class="bn-mono" x="{x + 18.5:.1f}" y="{cy + 4.1}" font-size="12" fill="#C9D1D9" '
+            f'<text class="bn-mono" x="{x + 18.5:.1f}" y="{cy + 4.3}" font-size="12.5" fill="#C9D1D9" '
             f'textLength="{lw:.1f}" lengthAdjust="spacing">{label}</text>'
-            f'<text class="bn-sans bn-on-{k}" x="{x + w - 9.5:.1f}" y="{cy + 7}" font-size="20" font-weight="800" '
+            f'<text class="bn-sans bn-on-{k}" x="{x + w - 9.5:.1f}" y="{cy + 7.5}" font-size="21" font-weight="800" '
             f'fill="#22D3EE" text-anchor="end" filter="url(#bnGlow)" opacity=".45">{count}</text>'
-            f'<text class="bn-sans bn-cnt-{k}" x="{x + w - 9.5:.1f}" y="{cy + 7}" font-size="20" font-weight="800" '
+            f'<text class="bn-sans bn-cnt-{k}" x="{x + w - 9.5:.1f}" y="{cy + 7.5}" font-size="21" font-weight="800" '
             f'fill="#67E8F9" text-anchor="end">{count}</text>'
             f'</g>')
 
@@ -375,7 +375,7 @@ def scene(L):
 def column(L):
     o = []
     o.append('<rect x="662" y="80" width="26" height="2" fill="#22D3EE"/>')
-    o.append(f'<text class="bn-mono" x="696" y="86" font-size="14" fill="#22D3EE" textLength="{L["kick_len"]}" '
+    o.append(f'<text class="bn-mono" x="696" y="86" font-size="15" fill="#22D3EE" textLength="{L["kick_len"]}" '
              f'lengthAdjust="spacing">{L["kicker"]}</text>')
     o.append('<text class="bn-sans" x="660" y="150" font-size="54" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6" '
              'textLength="486" lengthAdjust="spacing">Leandro Fernandes</text>')
@@ -386,18 +386,18 @@ def column(L):
     for i, (n, lab) in enumerate(stats):
         x = 662 + i * 124
         o.append(f'<text class="bn-sans" x="{x}" y="260" font-size="32" font-weight="800" fill="#22D3EE">{n}</text>')
-        o.append(f'<text class="bn-sans" x="{x}" y="281" font-size="13" font-weight="600" letter-spacing=".8" fill="#9AA7B4">{lab}</text>')
+        o.append(f'<text class="bn-sans" x="{x}" y="282" font-size="14" font-weight="600" letter-spacing=".8" fill="#B6C0CA">{lab}</text>')
     for x in (772, 896, 1020):
         o.append(f'<line class="bn-sep" x1="{x}" y1="236" x2="{x}" y2="287"/>')
     dot = '<tspan fill="#22D3EE"> · </tspan>'
     tools = dot.join(("Claude Code", "OpenCode", "Antigravity", "Hermes"))
-    o.append('<text class="bn-mono" x="662" y="326" font-size="17" font-weight="700" fill="#22D3EE">›</text>')
-    o.append(f'<text class="bn-mono" x="684" y="326" font-size="16" fill="#9AA7B4" textLength="402" '
+    o.append('<text class="bn-mono" x="662" y="326" font-size="18" font-weight="700" fill="#22D3EE">›</text>')
+    o.append(f'<text class="bn-mono" x="684" y="326" font-size="17" fill="#B0BAC4" textLength="430" '
              f'lengthAdjust="spacing">{tools}</text>')
-    o.append('<rect class="bn-cursor" x="1096" y="312" width="8.5" height="16.5" rx="1" fill="#22D3EE" opacity=".7"/>')
+    o.append('<rect class="bn-cursor" x="1122" y="311.5" width="8.5" height="17" rx="1" fill="#22D3EE" opacity=".7"/>')
     # closing line: the responsible-use principle behind the stack
     o.append('<rect x="662" y="350.5" width="12" height="2" fill="#22D3EE" opacity=".55"/>')
-    o.append(f'<text class="bn-sans" x="682" y="356" font-size="14" font-weight="500" fill="#A3AFBA">{L["note"]}</text>')
+    o.append(f'<text class="bn-sans" x="682" y="356" font-size="15" font-weight="500" fill="#B0BAC4">{L["note"]}</text>')
     return "\n".join(o)
 
 
@@ -405,7 +405,7 @@ LANG = {
     "en": dict(
         lang="en", file="banner-en.svg", agents="Agents",
         kicker="AI-ASSISTED SOFTWARE ENGINEERING", kick_len=326,
-        role="Full-Stack Developer · Software Engineering Student", role_fs=20, role_len=482,
+        role="Full-Stack Developer · Software Engineering Student", role_fs=21, role_len=482,
         note="Human-approved, evidence-based AI engineering.",
         title="Leandro Fernandes — AI-Assisted Software Engineering",
         desc=("Animated isometric 2.5D banner for Leandro Fernandes, Full-Stack Developer and Software "
@@ -417,7 +417,7 @@ LANG = {
     "pt": dict(
         lang="pt-BR", file="banner-pt.svg", agents="Agentes",
         kicker="ENGENHARIA DE SOFTWARE ASSISTIDA POR IA", kick_len=398,
-        role="Desenvolvedor Full-Stack · Estudante de Engenharia de Software", role_fs=17.5, role_len=484,
+        role="Desenvolvedor Full-Stack · Estudante de Engenharia de Software", role_fs=18, role_len=486,
         note="Engenharia com IA baseada em evidências e aprovação humana.",
         title="Leandro Fernandes — Engenharia de Software Assistida por IA",
         desc=("Banner animado isométrico 2.5D de Leandro Fernandes, Desenvolvedor Full-Stack e Estudante de "
