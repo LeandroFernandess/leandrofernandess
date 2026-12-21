@@ -3,7 +3,7 @@
 <sub><a href="./README.md">English</a> · <b>Português (Brasil)</b></sub>
 
 <a href="https://leandro-fernandes-portfolio.vercel.app">
-  <img src="./assets/banner.png" alt="Leandro Fernandes — Engenheiro de Software" width="100%" />
+  <img src="./assets/banner-pt.svg" alt="Banner isométrico animado. Um núcleo central &lt;/&gt; conectado a quatro estações — Agentes 11, Skills 220, MCPs 5 e Plugins 15 — ao lado de Leandro Fernandes, Desenvolvedor Full-Stack e Estudante de Engenharia de Software, engenharia de software assistida por IA. Ferramentas: Claude Code, OpenCode, Antigravity e Hermes." width="100%" />
 </a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1300&color=22D3EE&center=true&vCenter=true&width=820&lines=Desenvolvedor+Full-Stack;Estudante+de+Engenharia+de+Software;PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+SQL;Construindo+software+claro%2C+seguro+e+f%C3%A1cil+de+manter" alt="Desenvolvedor Full-Stack · Estudante de Engenharia de Software · PHP, JavaScript, TypeScript, Python, SQL · Construindo software claro, seguro e fácil de manter" />
@@ -57,6 +57,18 @@ Busco software que funcione, seja **seguro desde a concepção**, permaneça **c
 - **Java**, **C#** e **.NET**
 - **Arquitetura de software**, **segurança**, **qualidade**, **documentação** e **organização de projetos**
 - **Engenharia de software assistida por IA**, aplicada no [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)
+
+## Engenharia assistida por IA
+
+IA faz parte de como eu construo, não é experiência paralela. A stack do banner é o que eu uso no dia a dia:
+
+- **11 agentes especializados** — o [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework) define papéis para gestão de engenharia, produto, arquitetura de prompts, análise de sistema de design, arquitetura de software, planejamento de sprint, revisão de código, segurança e qualidade, documentação, liderança técnica e extração de conhecimento, apoiados por 9 skills de projeto, 6 fluxos de trabalho, 6 protocolos, 9 esquemas e adaptadores para Codex, Claude, Gemini e OpenCode.
+- **220 skills** — este perfil do Hermes Agent carrega atualmente 117 skills nativas mais 103 skills empacotadas em 15 plugins habilitados, cobrindo prática de engenharia, revisão de design, SEO, pesquisa, produtividade e as 9 skills de projeto do LF.
+- **5 servidores MCP** — OpenAI Developer Docs, Playwright, Context7, Mobbin e Brain Training, dando aos agentes documentação viva, automação de navegador e referências de design.
+- **15 plugins** — incluindo build-web-apps, product-design, frontend-design-premium, openai-developers, openai-templates, context7, figma, mobbin e supabase.
+- **Ferramentas** — Claude Code (Opus), OpenCode, Antigravity e Hermes Agent, com Git e Markdown como memória portátil de projeto.
+
+O processo importa mais que o modelo: classificar a demanda, escolher o fluxo, planejar escopo e critérios de aceite, obter aprovação humana, implementar com testes, revisar código e segurança, documentar o resultado e devolver os aprendizados ao framework. Aprovação humana e evidência vêm antes da automação — agentes precisam dizer o que leram, mudaram e verificaram, e nunca inventar resultados.
 
 ## Como eu construo
 

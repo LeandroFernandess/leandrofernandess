@@ -3,7 +3,7 @@
 <sub><b>English</b> · <a href="./README.pt-BR.md">Português (Brasil)</a></sub>
 
 <a href="https://leandro-fernandes-portfolio.vercel.app">
-  <img src="./assets/banner.png" alt="Leandro Fernandes — Software Engineer" width="100%" />
+  <img src="./assets/banner-en.svg" alt="Animated isometric banner. A central &lt;/&gt; core connects to four stations — Agents 11, Skills 220, MCPs 5 and Plugins 15 — next to Leandro Fernandes, Full-Stack Developer and Software Engineering Student, AI-assisted software engineering. Tools: Claude Code, OpenCode, Antigravity and Hermes." width="100%" />
 </a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1300&color=22D3EE&center=true&vCenter=true&width=820&lines=Full-Stack+Developer;Software+Engineering+Student;PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+SQL;Building+clear%2C+secure+and+maintainable+software" alt="Full-Stack Developer · Software Engineering student · PHP, JavaScript, TypeScript, Python, SQL · Building clear, secure and maintainable software" />
@@ -57,6 +57,18 @@ I care about software that works, is **secure by design**, stays **clear and eas
 - **Java**, **C#** and **.NET**
 - Software **architecture**, **security**, **quality**, **documentation** and **project organization**
 - **AI-assisted software engineering**, applied in the [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)
+
+## AI-assisted engineering
+
+AI is part of how I build, not an experiment on the side. The stack in the banner is what I run day to day:
+
+- **11 specialized agents** — the [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework) defines roles for engineering management, product, prompt architecture, design-system analysis, software architecture, sprint planning, code review, security and quality, documentation, technical leadership and knowledge extraction, supported by 9 project skills, 6 workflows, 6 protocols, 9 schemas and adapters for Codex, Claude, Gemini and OpenCode.
+- **220 skills** — this Hermes Agent profile currently loads 117 native skills plus 103 skills bundled with 15 enabled plugins, covering engineering practice, design review, SEO, research, productivity and the 9 LF project skills.
+- **5 MCP servers** — OpenAI Developer Docs, Playwright, Context7, Mobbin and Brain Training, giving agents live documentation, browser automation and design references.
+- **15 plugins** — including build-web-apps, product-design, frontend-design-premium, openai-developers, openai-templates, context7, figma, mobbin and supabase.
+- **Toolbelt** — Claude Code (Opus), OpenCode, Antigravity and Hermes Agent, with Git and Markdown as portable project memory.
+
+The process matters more than the model: classify the demand, choose the workflow, plan scope and acceptance criteria, get human approval, implement with tests, review code and security, document the result and feed the lessons back into the framework. Human approval and evidence come before automation — agents must say what they read, changed and verified, and never invent results.
 
 ## How I build
 
