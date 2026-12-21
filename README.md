@@ -11,8 +11,6 @@
 
 **Full-Stack Developer** · Contagem, MG, Brazil
 
-I build internal systems end to end — database, backend, interface and documentation.
-
 [Portfolio](https://leandro-fernandes-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/leandro-fernandes-951ab3189) · [Email](mailto:leandrofernandes1600@gmail.com)
 
 </div>

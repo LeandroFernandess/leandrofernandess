@@ -11,8 +11,6 @@
 
 **Desenvolvedor Full-Stack** · Contagem, MG, Brasil
 
-Construo sistemas internos de ponta a ponta — banco de dados, backend, interface e documentação.
-
 [Portfólio](https://leandro-fernandes-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/leandro-fernandes-951ab3189) · [Email](mailto:leandrofernandes1600@gmail.com)
 
 </div>
