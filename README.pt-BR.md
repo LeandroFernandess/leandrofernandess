@@ -108,6 +108,14 @@ Aplicação web modular que reúne finanças, anotações, documentos, treinos, 
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=LeandroFernandess&background=0F1216&border=0F1216&stroke=1E2A32&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="Sequência de contribuições" />
 
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake.svg" />
+  <img width="100%" alt="Animação de cobrinha comendo o gráfico de contribuições de Leandro Fernandes" src="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake.svg" />
+</picture>
+
 </div>
 
 ## Vamos conversar

@@ -108,6 +108,14 @@ A modular single-page app that brings finances, notes, documents, workouts, medi
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=LeandroFernandess&background=0F1216&border=0F1216&stroke=1E2A32&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
 
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake.svg" />
+  <img width="100%" alt="Snake animation eating Leandro Fernandes' contribution graph" src="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/output/snake.svg" />
+</picture>
+
 </div>
 
 ## Let's connect
