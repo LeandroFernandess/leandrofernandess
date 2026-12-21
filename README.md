@@ -1,217 +1,134 @@
 <div align="center">
 
+<sub><b>English</b> · <a href="./README.pt-BR.md">Português (Brasil)</a></sub>
+
 <a href="https://leandro-fernandes-portfolio.vercel.app">
-  <img
-    src="./assets/banner.png"
-    alt="Banner de apresentação de Leandro Fernandes"
-    width="100%"
-  />
+  <img src="./assets/banner.png" alt="Leandro Fernandes — Software Engineer" width="100%" />
 </a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1300&color=22D3EE&center=true&vCenter=true&width=820&lines=Full-Stack+Developer;Software+Engineering+Student;PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+SQL;Building+clear%2C+secure+and+maintainable+software" alt="Full-Stack Developer · Software Engineering student · PHP, JavaScript, TypeScript, Python, SQL · Building clear, secure and maintainable software" />
 
 <br>
 
-<h1>Olá, eu sou o Leandro 👋</h1>
-
-<h3>Desenvolvedor Full-Stack | Estudante de Engenharia de Software</h3>
-
-</div>
-
----
-
-## 👨‍💻 Sobre mim
-
-Sou desenvolvedor Full-Stack e estudante de Engenharia de Software, com experiência na construção e manutenção de aplicações, automações, integrações e soluções internas.
-
-Profissionalmente, trabalho principalmente com **PHP**, **JavaScript**, **HTML**, **CSS**, **SQL** e **Oracle**. Em projetos pessoais, também utilizo **Python**, **Django**, **Flask**, **Supabase**, **Firebase**, **Three.js** e **GSAP**.
-
-Atualmente, estou ampliando meus conhecimentos em **Java**, **C#** e **.NET**, além de aprofundar meus estudos em arquitetura de software, segurança, qualidade, documentação e organização de projetos.
-
-Busco construir soluções que sejam:
-
-- funcionais e confiáveis;
-- seguras desde a concepção;
-- claras e fáceis de manter;
-- bem documentadas;
-- organizadas arquiteturalmente;
-- responsivas e agradáveis para o usuário;
-- preparadas para evoluir sem depender de soluções improvisadas.
-
----
-
-## 🧭 Princípios de desenvolvimento
-
-Minha tomada de decisão segue, principalmente, esta ordem:
-
-```text
-1. Funcionalidade
-2. Segurança
-3. Clareza e manutenibilidade
-4. Performance
-5. Experiência do usuário
-6. Elegância da implementação
-```
-
-Acredito que um bom software é resultado não apenas de código, mas também de organização, documentação, padrões consistentes e decisões técnicas bem fundamentadas.
-
----
-
-## 🧰 Tecnologias e ferramentas
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <strong>⚙️ Back-End</strong>
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=python,django,php&perline=5" alt="Python, Django, PHP" />
-    </td>
-    <td align="center">
-      <strong>🎨 Front-End</strong>
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,threejs&perline=5" alt="HTML, CSS, JavaScript, Tailwind CSS e Three.js" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>🗄️ Dados e serviços</strong>
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase&perline=4" alt="MySQL, PostgreSQL, Firebase e Supabase" />
-      <br><br>
-    </td>
-    <td align="center">
-      <strong>🛠️ Ferramentas e plataformas</strong>
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel&perline=6" alt="Git, GitHub, Docker, VS Code, Postman, Vercel" />
-    </td>
-  </tr>
-</table>
-
-<h3>📚 Atualmente estudando</h3>
-
-<img src="https://skillicons.dev/icons?i=java,cs,dotnet,visualstudio,idea&perline=3" alt="Java, C#, .NET, Visual Studio, IntelliJ" />
+<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brazil-161b22?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brazil" />
+<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
 
 </div>
 
----
+## About me
 
-## 🚀 Projetos e iniciativas em destaque
+I'm **Leandro Fernandes**, a Full-Stack Developer and Software Engineering student from Contagem, Minas Gerais, Brazil.
 
-### 🧩 LF Engineering Framework
+Professionally, I build and maintain applications, automations, integrations and internal solutions with **PHP, JavaScript, SQL and Oracle**. In personal projects, I work with **Python, Django, Flask, TypeScript, React, Supabase, Firebase, Three.js and GSAP**.
 
-Framework pessoal criado para organizar o desenvolvimento de software por meio de processos, documentação, agentes especializados e padrões reutilizáveis.
+I care about software that works, is **secure by design**, stays **clear and easy to maintain**, is **well documented** and is **ready to evolve**.
 
-**Contexto:** projetos podem perder consistência quando requisitos, decisões técnicas, documentação e revisões ficam dispersos.
+<img src="./assets/terminal-en.svg" alt="Animated terminal card. whoami: Leandro Fernandes, Full-Stack Developer and Software Engineering student. stack: PHP, JavaScript, TypeScript, Python, SQL, Oracle, Django, Flask, Three.js, GSAP, Supabase, Firebase. Learning: Java, C#, .NET, architecture, security, quality, documentation. Principles: functionality, security, clarity, performance, UX, elegance." width="100%" />
 
-**Solução:** uma base estruturada para apoiar planejamento, arquitetura, execução, revisão, qualidade, segurança e reaproveitamento de conhecimento.
-
-**Principais áreas:**
-
-- requisitos e planejamento;
-- arquitetura e decisões técnicas;
-- organização de sprints;
-- revisão de código;
-- qualidade e segurança;
-- documentação e governança;
-- registro e reutilização de conhecimento.
-
-<!-- Adicione o link do repositório quando ele estiver público:
-[Ver projeto](URL_DO_REPOSITORIO)
--->
-
----
-
-### 📋 SIGP
-
-Sistema desenvolvido como parte da evolução dos meus estudos e práticas de engenharia de software.
-
-**Objetivo:** construir uma solução organizada e evolutiva, aplicando princípios de arquitetura, segurança, clareza de código e experiência do usuário.
-
-**Aprendizados aplicados:**
-
-- estruturação de requisitos;
-- separação de responsabilidades;
-- organização de dados;
-- validações e controle de acesso;
-- documentação técnica;
-- evolução incremental do produto.
-
-<!-- Adicione o link do repositório quando ele estiver público:
-[Ver projeto](URL_DO_REPOSITORIO)
--->
-
----
-
-### 🌐 Portfólio
-
-Portfólio pessoal criado para apresentar meus projetos, conhecimentos, experiências e evolução profissional.
-
-**Objetivo:** reunir minhas principais entregas em uma experiência visual responsiva, clara e interativa.
-
-**Tecnologias e conceitos:**
-
-- desenvolvimento Front-End;
-- responsividade;
-- animações e interações;
-- apresentação de projetos;
-- identidade profissional.
+## Tech stack
 
 <div align="center">
 
-<a href="https://leandro-fernandes-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Acessar_meu_portfólio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar o portfólio de Leandro Fernandes" />
-</a>
+**Languages**<br>
+![PHP](https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=22D3EE) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=22D3EE) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=22D3EE) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=22D3EE) ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=22D3EE)
+
+**Back-end**<br>
+![Django](https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=22D3EE) ![Flask](https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=22D3EE) ![Streamlit](https://img.shields.io/badge/Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=22D3EE) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=22D3EE) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=22D3EE)
+
+**Front-end**<br>
+![Three.js](https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=22D3EE) ![GSAP](https://img.shields.io/badge/GSAP-161b22?style=flat-square&logo=gsap&logoColor=22D3EE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=22D3EE)
+
+**Databases & services**<br>
+![Oracle](https://img.shields.io/badge/Oracle-161b22?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=22D3EE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=22D3EE) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=22D3EE) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=22D3EE)
+
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=22D3EE) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=22D3EE) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=22D3EE) ![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman&logoColor=22D3EE) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=22D3EE)
 
 </div>
 
----
-
-## 📊 Estatísticas do GitHub
+## Currently studying
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Leandro Fernandes" />
-
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=LeandroFernandess&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas por Leandro Fernandes" />
+<img src="https://skillicons.dev/icons?i=java,cs,dotnet&perline=3" alt="Java, C# and .NET" />
 
 </div>
 
-<br>
+- **Java**, **C#** and **.NET**
+- Software **architecture**, **security**, **quality**, **documentation** and **project organization**
+- **AI-assisted software engineering**, applied in the [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)
+
+## How I build
+
+My technical decisions follow this order:
+
+1. **Functionality** — it has to work and solve the right problem.
+2. **Security** — secure from design, not as an afterthought.
+3. **Clarity and maintainability** — code that is easy to read, change and hand over.
+4. **Performance** — fast where it matters.
+5. **User experience** — responsive, accessible and pleasant to use.
+6. **Elegance of implementation** — simplicity after the requirements are met.
+
+> Good software is more than code: it is organization, documentation, consistent standards and well-founded technical decisions.
+
+## Featured projects
+
+### [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)
+
+**Python · AI-assisted engineering · Documentation**
+
+A vendor-neutral framework for AI-assisted software engineering: reusable knowledge, specialized agents, workflows, protocols, schemas and bootstrap templates that keep planning, architecture, review and decisions consistent across projects. It is designed to be consumed by client projects as a read-only engineering library.
+
+### [EngendrarSystem](https://github.com/LeandroFernandess/EngendrarSystem) · [Live site](https://engendrar-system.vercel.app)
+
+**TypeScript · Node.js · React · Three.js · GSAP**
+
+Corporate and lead-generation website for Engendrar Soluções Mecânicas: a Node.js + TypeScript server with per-route SEO serving a React SPA, interactive 3D previews loaded on demand, a validated lead form and motion throughout the experience.
+
+### [LF-System — 3D Room](https://github.com/LeandroFernandess/LF-System)
+
+**React · TypeScript · Three.js**
+
+A bilingual 3D room built with React, TypeScript and Three.js: ring the bell to enter, move the camera around the room, pull books from the shelves and open the monitor to explore the LF Engineering System.
+
+### [SIGP v2 — Personal Management System](https://github.com/LeandroFernandess/SIGP_V2)
+
+**JavaScript · SPA · Firebase**
+
+A modular single-page app that brings finances, notes, documents, workouts, medical exams and more into one responsive workspace, with per-user data isolation and an AI-generated e-mail digest.
+
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=LeandroFernandess&theme=tokyonight&hide_border=true" alt="Sequência de contribuições de Leandro Fernandes" />
-
-</div>
-
-<br>
-
-<img
-  src="https://raw.githubusercontent.com/LeandroFernandess/LeandroFernandess/main/metrics.svg"
-  alt="Métricas do GitHub de Leandro Fernandes"
-  width="100%"
-/>
-
----
-
-## 🌎 Contato
-
-<div align="center">
-
-<p>Estou aberto a conexões, troca de conhecimentos e oportunidades para participar de projetos relevantes.</p>
-
-<a href="https://leandro-fernandes-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-</a>
-
-<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&show_icons=true&hide_border=true&hide=issues,contribs&include_all_commits=true&count_private=true&bg_color=0F1216&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&ring_color=22D3EE" alt="Leandro Fernandes' GitHub statistics: stars, commits and pull requests" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=LeandroFernandess&layout=compact&hide_border=true&langs_count=8&bg_color=0F1216&title_color=22D3EE&text_color=C9D1D9" alt="Most used languages" />
 
 <br><br>
 
-<h3>Construindo software com organização, segurança e propósito.</h3>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=LeandroFernandess&background=0F1216&border=0F1216&stroke=1E2A32&ring=22D3EE&fire=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
 
-<sub>Sempre aprendendo, documentando e aprimorando cada solução desenvolvida.</sub>
+</div>
+
+## Let's connect
+
+<div align="center">
+
+I'm open to connections, knowledge exchange and meaningful projects.
+
+<br>
+
+<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brazil-161b22?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brazil" />
+<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+
+<br>
+
+**Building software with organization, security and purpose.**
+
+<sub>Always learning, documenting and improving every solution.</sub>
 
 </div>
