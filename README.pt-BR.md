@@ -8,12 +8,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1300&color=22D3EE&center=true&vCenter=true&width=820&lines=Desenvolvedor+Full-Stack;Estudante+de+Engenharia+de+Software;PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+SQL;Construindo+software+claro%2C+seguro+e+f%C3%A1cil+de+manter" alt="Desenvolvedor Full-Stack · Estudante de Engenharia de Software · PHP, JavaScript, TypeScript, Python, SQL · Construindo software claro, seguro e fácil de manter" />
 
-<br>
-
-<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brasil-161b22?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brasil" />
-<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161b22?style=flat-square&logo=vercel&logoColor=22D3EE" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
-<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brasil-161b22?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brasil" />
+<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161b22?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
 
 </div>
 
@@ -32,19 +30,19 @@ Busco software que funcione, seja **seguro desde a concepção**, permaneça **c
 <div align="center">
 
 **Linguagens**<br>
-![PHP](https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=22D3EE) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=22D3EE) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=22D3EE) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=22D3EE) ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=22D3EE)
+![PHP](https://img.shields.io/badge/PHP-161b22?style=for-the-badge&logo=php&logoColor=22D3EE) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=22D3EE) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=22D3EE) ![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=22D3EE) ![SQL](https://img.shields.io/badge/SQL-161b22?style=for-the-badge) ![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5&logoColor=22D3EE) ![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=22D3EE)
 
 **Back-end**<br>
-![Django](https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=22D3EE) ![Flask](https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=22D3EE) ![Streamlit](https://img.shields.io/badge/Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=22D3EE) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=22D3EE) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=22D3EE)
+![Django](https://img.shields.io/badge/Django-161b22?style=for-the-badge&logo=django&logoColor=22D3EE) ![Flask](https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=22D3EE) ![Streamlit](https://img.shields.io/badge/Streamlit-161b22?style=for-the-badge&logo=streamlit&logoColor=22D3EE) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=22D3EE) ![Express](https://img.shields.io/badge/Express-161b22?style=for-the-badge&logo=express&logoColor=22D3EE)
 
 **Front-end**<br>
-![Three.js](https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=22D3EE) ![GSAP](https://img.shields.io/badge/GSAP-161b22?style=flat-square&logo=gsap&logoColor=22D3EE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=22D3EE)
+![Three.js](https://img.shields.io/badge/Three.js-161b22?style=for-the-badge&logo=threedotjs&logoColor=22D3EE) ![GSAP](https://img.shields.io/badge/GSAP-161b22?style=for-the-badge&logo=gsap&logoColor=22D3EE) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=22D3EE)
 
 **Bancos de dados e serviços**<br>
-![Oracle](https://img.shields.io/badge/Oracle-161b22?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=22D3EE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=22D3EE) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=22D3EE) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=22D3EE)
+![Oracle](https://img.shields.io/badge/Oracle-161b22?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=22D3EE) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=22D3EE) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=for-the-badge&logo=firebase&logoColor=22D3EE) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=22D3EE)
 
 **Ferramentas**<br>
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=22D3EE) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=22D3EE) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=22D3EE) ![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman&logoColor=22D3EE) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=22D3EE)
+![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=22D3EE) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=22D3EE) ![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=22D3EE) ![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=for-the-badge) ![Postman](https://img.shields.io/badge/Postman-161b22?style=for-the-badge&logo=postman&logoColor=22D3EE) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=for-the-badge&logo=vercel&logoColor=22D3EE)
 
 </div>
 
@@ -120,10 +118,10 @@ Estou aberto a conexões, troca de conhecimentos e projetos relevantes.
 
 <br>
 
-<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brasil-161b22?style=flat-square&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brasil" />
-<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161b22?style=flat-square&logo=vercel&logoColor=22D3EE" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
-<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Contagem%2C%20MG%20%C2%B7%20Brasil-161b22?style=for-the-badge&logo=googlemaps&logoColor=22D3EE" alt="Contagem, MG · Brasil" />
+<a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161b22?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
+<a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
 
 <br>
 
