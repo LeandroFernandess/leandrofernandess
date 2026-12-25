@@ -1,103 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="bn-t bn-d" lang="en">
 <title id="bn-t">Leandro Fernandes — Full-Stack Developer</title>
-<desc id="bn-d">An engineering drawing sheet. In the exploded isometric view, a three-layer system floats apart: data (Oracle, SQL), logic (PHP, Python, Node) and interface (React, TypeScript). Leandro Fernandes, Full-Stack Developer, Contagem, MG, Brazil.</desc>
+<desc id="bn-d">An engineering-sheet banner: an isometric conveyor loop with four work blocks moving around the track. Leandro Fernandes, Full-Stack Developer, Contagem, MG, Brazil — systems end to end, planned, built, verified and documented with AI agents.</desc>
 <style><![CDATA[
-:root{--bg:#F2EDE4;--ink:#14181C;--ink-soft:#4A4640;--muted:#565046;--border:#D7CFC1;--grid:#E1D9CC;--line:#14181C;--top:#FFFFFF;--left:#E8E0D3;--right:#D5CAB8;--accent:#B99C73;--accent-strong:#644C29;--balloon-fill:#14181C;--balloon-text:#F2EDE4}
+:root{--bg:#F2EDE4;--ink:#14181C;--ink-soft:#4A4640;--muted:#565046;--border:#D7CFC1;--line:#14181C;--board-top:#FBF8F1;--board-side:#D9D0C1;--board-edge:#14181C;--tick:#8C8474;--blk-top:#FFFFFF;--blk-left:#C8AB80;--blk-right:#96794E;--accent:#B99C73;--accent-strong:#644C29;--shadow:#14181C;--shadow-op:0.15}
 
     .overline{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;fill:#644C29}
     .name{font-family:'Rockwell', 'Roboto Slab', 'SuperClarendon', Georgia, 'Times New Roman', serif;font-weight:700;font-size:86px;fill:#14181C}
-    .tagline{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:21px;fill:#4A4640}
-    .foot{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:13px;letter-spacing:.2px;fill:#565046}
-    .sheet{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11px;letter-spacing:1.4px;fill:#565046}
-    .co-name{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:17px;font-weight:700;letter-spacing:1.4px;fill:#14181C}
-    .co-tech{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13px;fill:#4A4640}
-    .balloon{fill:#14181C}
-    .balloon-num{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;font-weight:700;fill:#F2EDE4}
-    .face-l{fill:#E8E0D3;stroke:#14181C;stroke-width:1.8;stroke-linejoin:round}
-    .face-r{fill:#D5CAB8;stroke:#14181C;stroke-width:1.8;stroke-linejoin:round}
-    .face-t{fill:#FFFFFF;stroke:#14181C;stroke-width:1.8;stroke-linejoin:round}
-    .orn-line{fill:none;stroke:#14181C;stroke-width:1.35;stroke-opacity:.78;stroke-linejoin:round}
-    .orn-fill{stroke:none;opacity:.14}
-    .orn-accent{stroke:none}
-    .orn-dot{fill:#14181C;fill-opacity:.72}
-    .orn-glyph{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:23px;font-weight:700;fill:#644C29}
-    .leader{stroke:#14181C;stroke-width:1.1;stroke-opacity:.65}
-    .leader-dot{fill:#14181C}
-    .guide{stroke:#B99C73;stroke-width:1.2;stroke-dasharray:3 5;stroke-opacity:.8;fill:none}
-    .grid{stroke:#E1D9CC;stroke-width:1;fill:none}
-    .ground{stroke:#D7CFC1;stroke-width:1;stroke-dasharray:2 6}
+    .tagline{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:20px;fill:#4A4640}
+    .foot{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:13px;letter-spacing:.3px;fill:#565046}
+    .sheet{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:1.4px;fill:#565046}
+    .fig{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:1.8px;fill:#565046;text-anchor:middle}
+    .arrow{fill:none;stroke:#644C29;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+    .blk-sh{fill:#14181C;opacity:0.15}
     .frame{fill:none;stroke:#D7CFC1;stroke-width:1}
     .rule{stroke:#14181C;stroke-opacity:.28;stroke-width:1;fill:none}
-    .rim{fill:none;stroke:#644C29;stroke-width:2.6;stroke-linejoin:round;opacity:0}
-    .guide-g{opacity:0}
-    .pkt{fill:#644C29;opacity:0}
-    .ring{fill:none;stroke:#644C29;stroke-width:1.6;opacity:0;transform-box:fill-box;transform-origin:center}
-    .lift{transform:translateY(0)}
-    .callout{opacity:1}
-    .lift-logic{animation:lift-logic 14.0s cubic-bezier(.4,0,.2,1) infinite}
-    .lift-iface{animation:lift-iface 14.0s cubic-bezier(.4,0,.2,1) infinite}
-    .guide-g{animation:guides 14.0s ease-in-out infinite}
-    .callout-1{animation:callout-1 14.0s ease-in-out infinite}
-    .callout-2{animation:callout-2 14.0s ease-in-out infinite}
-    .callout-3{animation:callout-3 14.0s ease-in-out infinite}
-    .rim-1{animation:rim-1 14.0s linear infinite}
-    .rim-2{animation:rim-2 14.0s linear infinite}
-    .rim-3{animation:rim-3 14.0s linear infinite}
-    .pkt{animation:packet 14.0s cubic-bezier(.4,0,.2,1) infinite}
-    .ring-1{animation:ring-1 14.0s ease-out infinite}
-    .ring-2{animation:ring-2 14.0s ease-out infinite}
-    .ring-3{animation:ring-3 14.0s ease-out infinite}
-    @keyframes lift-logic{0%{transform:translateY(-78px)}6.429%{transform:translateY(-78px)}14.286%{transform:translateY(0)}69.286%{transform:translateY(0)}77.857%{transform:translateY(-78px)}100%{transform:translateY(-78px)}}
-    @keyframes lift-iface{0%{transform:translateY(-156px)}10.714%{transform:translateY(-156px)}18.571%{transform:translateY(0)}70%{transform:translateY(0)}78.571%{transform:translateY(-156px)}100%{transform:translateY(-156px)}}
-    @keyframes guides{0%{opacity:1}7.143%{opacity:1}20%{opacity:0}70%{opacity:0}78.571%{opacity:1}100%{opacity:1}}
-    @keyframes callout-1{0%{opacity:1}6.429%{opacity:1}10.714%{opacity:0}77.857%{opacity:0}82.143%{opacity:1}100%{opacity:1}}
-    @keyframes callout-2{0%{opacity:1}6.429%{opacity:1}11.429%{opacity:0}71.429%{opacity:0}76.429%{opacity:1}100%{opacity:1}}
-    @keyframes callout-3{0%{opacity:1}10.714%{opacity:1}15.714%{opacity:0}72.5%{opacity:0}77.857%{opacity:1}100%{opacity:1}}
-    @keyframes rim-1{0%{opacity:0}37.286%{opacity:0}38.571%{opacity:1}47.143%{opacity:1}48.714%{opacity:0}100%{opacity:0}}
-    @keyframes rim-2{0%{opacity:0}5.143%{opacity:0}6.429%{opacity:1}14.286%{opacity:1}15.857%{opacity:0}43.714%{opacity:0}45%{opacity:1}53.571%{opacity:1}55.143%{opacity:0}100%{opacity:0}}
-    @keyframes rim-3{0%{opacity:0}9.429%{opacity:0}10.714%{opacity:1}18.571%{opacity:1}20.143%{opacity:0}50.857%{opacity:0}52.143%{opacity:1}60.714%{opacity:1}62.286%{opacity:0}100%{opacity:0}}
-    @keyframes packet{0%{opacity:0;transform:translateY(0)}38.214%{opacity:0;transform:translateY(0)}38.929%{opacity:1;transform:translateY(0)}40.714%{opacity:1;transform:translateY(0)}46.429%{opacity:1;transform:translateY(-26px)}47.857%{opacity:1;transform:translateY(-26px)}53.571%{opacity:1;transform:translateY(-52px)}59.286%{opacity:0;transform:translateY(-52px)}100%{opacity:0;transform:translateY(-52px)}}
-    @keyframes ring-1{0%{opacity:0;transform:scale(.55)}38.429%{opacity:0;transform:scale(.55)}38.857%{opacity:.9;transform:scale(.6)}42.5%{opacity:0;transform:scale(2.1)}100%{opacity:0;transform:scale(.55)}}
-    @keyframes ring-2{0%{opacity:0;transform:scale(.55)}46.286%{opacity:0;transform:scale(.55)}46.714%{opacity:.9;transform:scale(.6)}50.357%{opacity:0;transform:scale(2.1)}100%{opacity:0;transform:scale(.55)}}
-    @keyframes ring-3{0%{opacity:0;transform:scale(.55)}53.429%{opacity:0;transform:scale(.55)}53.857%{opacity:.9;transform:scale(.6)}57.5%{opacity:0;transform:scale(2.1)}100%{opacity:0;transform:scale(.55)}}
+    .band-top{fill:#FBF8F1;stroke:#14181C;stroke-width:1.6;stroke-linejoin:round}
+    .band-side{fill:#D9D0C1;stroke:#14181C;stroke-width:1.6;stroke-linejoin:round}
+    .tick{fill:none;stroke:#8C8474;stroke-width:1;stroke-opacity:.55;stroke-linecap:round}
+    .rail{fill:none;stroke:#14181C;stroke-opacity:.32;stroke-width:1.6}
+    .flow{fill:none;stroke:#644C29;stroke-width:2;stroke-linecap:round;stroke-dasharray:3 15;animation:flow 1.8s linear infinite}
+    .blk-l{fill:#C8AB80;stroke:#14181C;stroke-width:1.2;stroke-linejoin:round}
+    .blk-r{fill:#96794E;stroke:#14181C;stroke-width:1.2;stroke-linejoin:round}
+    .blk-t{fill:#FFFFFF;stroke:#14181C;stroke-width:1.2;stroke-linejoin:round}
+    .blk{offset-path:path("M1046.8,244.9 L1052.5,247.0 L1057.3,249.3 L1061.1,251.8 L1063.9,254.4 L1065.6,257.1 L1066.2,259.8 L1065.6,262.5 L1063.9,265.2 L1061.1,267.8 L1057.3,270.3 L1052.5,272.6 L1046.8,274.6 L967.1,299.9 L960.6,301.8 L953.4,303.3 L945.7,304.5 L937.5,305.4 L929.0,305.9 L920.4,306.1 L911.7,305.9 L903.2,305.4 L895.0,304.5 L887.3,303.3 L880.1,301.8 L873.6,299.9 L669.2,235.1 L663.5,233.0 L658.7,230.7 L654.9,228.2 L652.1,225.6 L650.4,222.9 L649.8,220.2 L650.4,217.5 L652.1,214.8 L654.9,212.2 L658.7,209.7 L663.5,207.4 L669.2,205.3 L748.9,180.1 L755.4,178.2 L762.6,176.7 L770.3,175.5 L778.5,174.6 L787.0,174.1 L795.6,173.9 L804.3,174.1 L812.8,174.6 L821.0,175.5 L828.7,176.7 L835.9,178.2 L842.4,180.1 Z");offset-rotate:0deg;animation:walk 16.0s linear infinite}
+    .blk{offset-distance:0%}
+    .b2{animation-delay:-4.00s;offset-distance:25%}
+    .b3{animation-delay:-8.00s;offset-distance:50%}
+    .b4{animation-delay:-12.00s;offset-distance:75%}
+    @keyframes flow{to{stroke-dashoffset:-36}}
+    @keyframes walk{from{offset-distance:0%}to{offset-distance:100%}}
     @media (prefers-reduced-motion:reduce){
       *{animation:none!important}
-      .lift-logic{transform:translateY(-78px)}
-      .lift-iface{transform:translateY(-156px)}
-      .guide-g{opacity:1}
     }
     
 ]]></style>
 <defs>
 <clipPath id="bn-clip"><rect width="1200" height="400" rx="16"/></clipPath>
-<clipPath id="bn-ground"><polygon points="404.0,244.5 594.5,305.0 404.0,365.5 213.5,305.0"/></clipPath>
 </defs>
 <g clip-path="url(#bn-clip)">
 <rect width="1200" height="400" fill="#F2EDE4"/>
 <rect class="frame" x="20" y="20" width="1160" height="360" rx="6"/>
 
-<g clip-path="url(#bn-ground)"><line class="grid" x1="404.0" y1="244.5" x2="213.5" y2="305.0"/><line class="grid" x1="404.0" y1="244.5" x2="594.5" y2="305.0"/><line class="grid" x1="423.1" y1="250.6" x2="232.5" y2="311.1"/><line class="grid" x1="384.9" y1="250.6" x2="575.5" y2="311.1"/><line class="grid" x1="442.1" y1="256.6" x2="251.6" y2="317.1"/><line class="grid" x1="365.9" y1="256.6" x2="556.4" y2="317.1"/><line class="grid" x1="461.2" y1="262.6" x2="270.6" y2="323.1"/><line class="grid" x1="346.8" y1="262.6" x2="537.4" y2="323.1"/><line class="grid" x1="480.2" y1="268.7" x2="289.7" y2="329.2"/><line class="grid" x1="327.8" y1="268.7" x2="518.3" y2="329.2"/><line class="grid" x1="499.3" y1="274.8" x2="308.7" y2="335.2"/><line class="grid" x1="308.7" y1="274.8" x2="499.3" y2="335.2"/><line class="grid" x1="518.3" y1="280.8" x2="327.8" y2="341.3"/><line class="grid" x1="289.7" y1="280.8" x2="480.2" y2="341.3"/><line class="grid" x1="537.4" y1="286.9" x2="346.8" y2="347.4"/><line class="grid" x1="270.6" y1="286.9" x2="461.2" y2="347.4"/><line class="grid" x1="556.4" y1="292.9" x2="365.9" y2="353.4"/><line class="grid" x1="251.6" y1="292.9" x2="442.1" y2="353.4"/><line class="grid" x1="575.5" y1="298.9" x2="384.9" y2="359.4"/><line class="grid" x1="232.5" y1="298.9" x2="423.1" y2="359.4"/><line class="grid" x1="594.5" y1="305.0" x2="404.0" y2="365.5"/><line class="grid" x1="213.5" y1="305.0" x2="404.0" y2="365.5"/></g>
-<polygon class="ground" points="404.0,244.5 594.5,305.0 404.0,365.5 213.5,305.0" fill="none"/>
-<g class="guide-g"><line class="guide" x1="379.8" y1="241.6" x2="379.8" y2="33.6"/><line class="guide" x1="556.4" y1="297.7" x2="556.4" y2="89.7"/><line class="guide" x1="428.2" y1="338.4" x2="428.2" y2="130.4"/></g>
+<text class="sheet" x="1152" y="52" text-anchor="end">LF · SHEET 01/01 · 2026</text>
 
-<g transform="translate(0,0)"><g class="lift lift-data"><polygon class="face-l" points="251.6,282.3 428.2,338.4 428.2,353.4 251.6,297.3"/><polygon class="face-r" points="556.4,297.7 428.2,338.4 428.2,353.4 556.4,312.7"/><polygon class="face-t" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><polygon class="orn-fill" points="381.5,256.4 509.7,297.1 481.9,305.9 353.8,265.2" fill="#14181C"/><polygon class="orn-accent" points="417.9,285.6 449.9,295.8 422.2,304.6 390.1,294.4" fill="#B99C73"/><line class="orn-line" x1="413.5" y1="266.6" x2="330.4" y2="293.0"/><line class="orn-line" x1="445.6" y1="276.8" x2="362.4" y2="303.2"/><line class="orn-line" x1="477.6" y1="287.0" x2="394.5" y2="313.4"/><line class="orn-line" x1="353.8" y1="265.2" x2="481.9" y2="305.9"/><line class="orn-line" x1="326.1" y1="274.1" x2="454.2" y2="314.8"/><polygon class="orn-line" points="381.5,256.4 509.7,297.1 426.5,323.6 298.3,282.9"/><polygon class="rim rim-1" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><g class="callout callout-1"><line class="leader" x1="221.6" y1="282.3" x2="248.6" y2="282.3"/><circle class="leader-dot" cx="250.1" cy="282.3" r="2.3"/><circle class="balloon" cx="56.0" cy="282.3" r="13"/><text class="balloon-num" x="56.0" y="286.5" text-anchor="middle">01</text><text class="co-name" x="80" y="283.3">DATA</text><text class="co-tech" x="80" y="301.3">Oracle · SQL</text></g></g></g>
-<g transform="translate(0,-26)"><g class="lift lift-logic"><polygon class="face-l" points="251.6,282.3 428.2,338.4 428.2,353.4 251.6,297.3"/><polygon class="face-r" points="556.4,297.7 428.2,338.4 428.2,353.4 556.4,312.7"/><polygon class="face-t" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><polygon class="orn-line" points="395.3,265.2 481.9,292.8 412.7,314.8 326.1,287.2"/><text class="orn-glyph" x="404.0" y="297.5" text-anchor="middle">&lt;/&gt;</text><polygon class="rim rim-2" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><g class="callout callout-2"><line class="leader" x1="221.6" y1="282.3" x2="248.6" y2="282.3"/><circle class="leader-dot" cx="250.1" cy="282.3" r="2.3"/><circle class="balloon" cx="56.0" cy="282.3" r="13"/><text class="balloon-num" x="56.0" y="286.5" text-anchor="middle">02</text><text class="co-name" x="80" y="283.3">LOGIC</text><text class="co-tech" x="80" y="301.3">PHP · Python · Node</text></g></g></g>
-<g transform="translate(0,-52)"><g class="lift lift-iface"><polygon class="face-l" points="251.6,282.3 428.2,338.4 428.2,353.4 251.6,297.3"/><polygon class="face-r" points="556.4,297.7 428.2,338.4 428.2,353.4 556.4,312.7"/><polygon class="face-t" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><polygon class="orn-line" points="386.7,259.2 501.0,295.5 424.8,319.7 310.5,283.4"/><line class="orn-line" x1="369.4" y1="264.7" x2="483.7" y2="301.0"/><ellipse class="orn-dot" cx="388.4" cy="265.2" rx="2.2" ry="1.5"/><ellipse class="orn-dot" cx="395.3" cy="267.4" rx="2.2" ry="1.5"/><ellipse class="orn-dot" cx="402.3" cy="269.6" rx="2.2" ry="1.5"/><line class="orn-line" x1="365.9" y1="272.4" x2="417.9" y2="288.9"/><line class="orn-line" x1="355.5" y1="275.7" x2="390.1" y2="286.7"/><line class="orn-line" x1="345.1" y1="279.0" x2="405.7" y2="298.2"/><polygon class="orn-accent" points="410.9,301.0 435.2,308.7 421.3,313.1 397.1,305.4" fill="#B99C73"/><polygon class="rim rim-3" points="379.8,241.6 556.4,297.7 428.2,338.4 251.6,282.3"/><g class="callout callout-3"><line class="leader" x1="221.6" y1="282.3" x2="248.6" y2="282.3"/><circle class="leader-dot" cx="250.1" cy="282.3" r="2.3"/><circle class="balloon" cx="56.0" cy="282.3" r="13"/><text class="balloon-num" x="56.0" y="286.5" text-anchor="middle">03</text><text class="co-name" x="80" y="283.3">INTERFACE</text><text class="co-tech" x="80" y="301.3">React · TypeScript</text></g></g></g>
+<text class="overline" x="64" y="98">FULL-STACK DEVELOPER  ·  CONTAGEM, MG, BRAZIL</text>
+<text class="name" x="60" y="190">Leandro</text>
+<text class="name" x="60" y="264">Fernandes</text>
+<rect x="64" y="282" width="54" height="4" fill="#B99C73"/>
+<line class="rule" x1="130" y1="284" x2="520" y2="284"/>
+<text class="tagline" x="64" y="318">Systems end to end — planned, built,</text>
+<text class="tagline" x="64" y="344">verified and documented with AI agents.</text>
+<text class="foot" x="64" y="374">PHP · PYTHON · TYPESCRIPT · ORACLE · CLAUDE CODE</text>
 
-<ellipse class="ring ring-1" cx="404" cy="290" rx="20" ry="12"/>
-<ellipse class="ring ring-2" cx="404" cy="264" rx="20" ry="12"/>
-<ellipse class="ring ring-3" cx="404" cy="238" rx="20" ry="12"/>
-<path class="pkt" d="M404,284 l6,6 -6,6 -6,-6 z"/>
-
-<text class="sheet" x="48" y="370">LF · SHEET 01/01 · 2026</text>
-
-<text class="overline" x="642" y="98">FULL-STACK DEVELOPER  ·  CONTAGEM, MG, BRAZIL</text>
-<text class="name" x="640" y="184">Leandro</text>
-<text class="name" x="640" y="258">Fernandes</text>
-<rect x="642" y="278" width="54" height="4" fill="#B99C73"/>
-<line class="rule" x1="704" y1="280" x2="1152" y2="280"/>
-<text class="tagline" x="642" y="314">I build internal systems end to end —</text>
-<text class="tagline" x="642" y="342">database, backend, interface and documentation.</text>
-<text class="foot" x="642" y="370">Systems, data and automation at CNH Industrial since 2020</text>
+<path class="band-side" d="M1058.1,241.4 L1066.4,244.5 L1073.1,248.0 L1078.1,251.7 L1081.1,255.7 L1082.1,259.8 L1081.1,263.9 L1078.1,267.9 L1073.1,271.6 L1066.4,275.1 L1058.1,278.2 L978.4,303.5 L968.6,306.2 L957.6,308.3 L945.7,309.9 L933.2,310.8 L920.4,311.2 L907.5,310.8 L895.0,309.9 L883.1,308.3 L872.1,306.2 L862.3,303.5 L657.9,238.6 L649.6,235.5 L642.9,232.0 L637.9,228.3 L634.9,224.3 L633.9,220.2 L634.9,216.1 L637.9,212.1 L642.9,208.4 L649.6,204.9 L657.9,201.8 L737.6,176.5 L747.4,173.8 L758.4,171.7 L770.3,170.1 L782.8,169.2 L795.6,168.8 L808.5,169.2 L821.0,170.1 L832.9,171.7 L843.9,173.8 L853.7,176.5 Z M1035.5,248.5 L1040.7,250.4 L1044.8,252.6 L1047.8,254.9 L1049.6,257.3 L1050.2,259.8 L1049.6,262.3 L1047.8,264.7 L1044.8,267.0 L1040.7,269.2 L1035.5,271.1 L955.9,296.4 L949.9,298.0 L943.2,299.3 L935.9,300.3 L928.2,300.8 L920.4,301.0 L912.5,300.8 L904.8,300.3 L897.6,299.3 L890.8,298.0 L884.8,296.4 L680.5,231.5 L675.3,229.6 L671.2,227.4 L668.2,225.1 L666.4,222.7 L665.8,220.2 L666.4,217.7 L668.2,215.3 L671.2,213.0 L675.3,210.8 L680.5,208.9 L760.1,183.6 L766.1,182.0 L772.8,180.7 L780.1,179.7 L787.8,179.2 L795.6,179.0 L803.5,179.2 L811.2,179.7 L818.4,180.7 L825.2,182.0 L831.2,183.6 Z" fill-rule="evenodd" transform="translate(0,8)"/>
+<path class="band-top" d="M1058.1,241.4 L1066.4,244.5 L1073.1,248.0 L1078.1,251.7 L1081.1,255.7 L1082.1,259.8 L1081.1,263.9 L1078.1,267.9 L1073.1,271.6 L1066.4,275.1 L1058.1,278.2 L978.4,303.5 L968.6,306.2 L957.6,308.3 L945.7,309.9 L933.2,310.8 L920.4,311.2 L907.5,310.8 L895.0,309.9 L883.1,308.3 L872.1,306.2 L862.3,303.5 L657.9,238.6 L649.6,235.5 L642.9,232.0 L637.9,228.3 L634.9,224.3 L633.9,220.2 L634.9,216.1 L637.9,212.1 L642.9,208.4 L649.6,204.9 L657.9,201.8 L737.6,176.5 L747.4,173.8 L758.4,171.7 L770.3,170.1 L782.8,169.2 L795.6,168.8 L808.5,169.2 L821.0,170.1 L832.9,171.7 L843.9,173.8 L853.7,176.5 Z M1035.5,248.5 L1040.7,250.4 L1044.8,252.6 L1047.8,254.9 L1049.6,257.3 L1050.2,259.8 L1049.6,262.3 L1047.8,264.7 L1044.8,267.0 L1040.7,269.2 L1035.5,271.1 L955.9,296.4 L949.9,298.0 L943.2,299.3 L935.9,300.3 L928.2,300.8 L920.4,301.0 L912.5,300.8 L904.8,300.3 L897.6,299.3 L890.8,298.0 L884.8,296.4 L680.5,231.5 L675.3,229.6 L671.2,227.4 L668.2,225.1 L666.4,222.7 L665.8,220.2 L666.4,217.7 L668.2,215.3 L671.2,213.0 L675.3,210.8 L680.5,208.9 L760.1,183.6 L766.1,182.0 L772.8,180.7 L780.1,179.7 L787.8,179.2 L795.6,179.0 L803.5,179.2 L811.2,179.7 L818.4,180.7 L825.2,182.0 L831.2,183.6 Z" fill-rule="evenodd"/>
+<path class="tick" d="M1058.3,241.7 L1035.3,248.2 M1079.2,265.7 L1049.2,263.8 M1035.3,285.2 L1013.6,278.3 M987.4,300.4 L965.8,293.5 M916.9,310.9 L918.9,301.2 M849.9,299.3 L871.5,292.4 M802.0,284.1 L823.6,277.2 M754.1,268.9 L775.8,262.0 M706.3,253.7 L727.9,246.8 M658.4,238.5 L680.0,231.6 M636.8,214.3 L666.8,216.2 M680.7,194.8 L702.4,201.7 M728.6,179.6 L750.2,186.5 M799.1,169.1 L797.1,178.8 M866.1,180.7 L844.5,187.6 M914.0,195.9 L892.4,202.8 M961.9,211.1 L940.2,218.0 M1009.7,226.3 L988.1,233.2"/>
+<path class="rail" d="M1046.8,244.9 L1052.5,247.0 L1057.3,249.3 L1061.1,251.8 L1063.9,254.4 L1065.6,257.1 L1066.2,259.8 L1065.6,262.5 L1063.9,265.2 L1061.1,267.8 L1057.3,270.3 L1052.5,272.6 L1046.8,274.6 L967.1,299.9 L960.6,301.8 L953.4,303.3 L945.7,304.5 L937.5,305.4 L929.0,305.9 L920.4,306.1 L911.7,305.9 L903.2,305.4 L895.0,304.5 L887.3,303.3 L880.1,301.8 L873.6,299.9 L669.2,235.1 L663.5,233.0 L658.7,230.7 L654.9,228.2 L652.1,225.6 L650.4,222.9 L649.8,220.2 L650.4,217.5 L652.1,214.8 L654.9,212.2 L658.7,209.7 L663.5,207.4 L669.2,205.3 L748.9,180.1 L755.4,178.2 L762.6,176.7 L770.3,175.5 L778.5,174.6 L787.0,174.1 L795.6,173.9 L804.3,174.1 L812.8,174.6 L821.0,175.5 L828.7,176.7 L835.9,178.2 L842.4,180.1 Z"/>
+<path class="flow" d="M1046.8,244.9 L1052.5,247.0 L1057.3,249.3 L1061.1,251.8 L1063.9,254.4 L1065.6,257.1 L1066.2,259.8 L1065.6,262.5 L1063.9,265.2 L1061.1,267.8 L1057.3,270.3 L1052.5,272.6 L1046.8,274.6 L967.1,299.9 L960.6,301.8 L953.4,303.3 L945.7,304.5 L937.5,305.4 L929.0,305.9 L920.4,306.1 L911.7,305.9 L903.2,305.4 L895.0,304.5 L887.3,303.3 L880.1,301.8 L873.6,299.9 L669.2,235.1 L663.5,233.0 L658.7,230.7 L654.9,228.2 L652.1,225.6 L650.4,222.9 L649.8,220.2 L650.4,217.5 L652.1,214.8 L654.9,212.2 L658.7,209.7 L663.5,207.4 L669.2,205.3 L748.9,180.1 L755.4,178.2 L762.6,176.7 L770.3,175.5 L778.5,174.6 L787.0,174.1 L795.6,173.9 L804.3,174.1 L812.8,174.6 L821.0,175.5 L828.7,176.7 L835.9,178.2 L842.4,180.1 Z"/>
+<path class="arrow" d="M997.5,285.7 L989.7,292.8 L1000.1,294.1 M785.2,267.3 L774.7,268.5 L782.5,275.6 M718.5,194.3 L726.3,187.2 L715.9,185.9 M930.8,212.7 L941.3,211.5 L933.5,204.4"/>
+<g class="blk b1"><polygon class="blk-sh" points="0.0,-3.3 24.6,4.5 0.0,12.3 -24.6,4.5"/><polygon class="blk-l" points="-20.8,-12.0 0.0,-5.4 0.0,6.6 -20.8,0.0"/><polygon class="blk-r" points="20.8,-12.0 0.0,-5.4 0.0,6.6 20.8,0.0"/><polygon class="blk-t" points="0.0,-18.6 20.8,-12.0 0.0,-5.4 -20.8,-12.0"/></g><g class="blk b2"><polygon class="blk-sh" points="0.0,-3.3 24.6,4.5 0.0,12.3 -24.6,4.5"/><polygon class="blk-l" points="-20.8,-12.0 0.0,-5.4 0.0,6.6 -20.8,0.0"/><polygon class="blk-r" points="20.8,-12.0 0.0,-5.4 0.0,6.6 20.8,0.0"/><polygon class="blk-t" points="0.0,-18.6 20.8,-12.0 0.0,-5.4 -20.8,-12.0"/></g><g class="blk b3"><polygon class="blk-sh" points="0.0,-3.3 24.6,4.5 0.0,12.3 -24.6,4.5"/><polygon class="blk-l" points="-20.8,-12.0 0.0,-5.4 0.0,6.6 -20.8,0.0"/><polygon class="blk-r" points="20.8,-12.0 0.0,-5.4 0.0,6.6 20.8,0.0"/><polygon class="blk-t" points="0.0,-18.6 20.8,-12.0 0.0,-5.4 -20.8,-12.0"/></g><g class="blk b4"><polygon class="blk-sh" points="0.0,-3.3 24.6,4.5 0.0,12.3 -24.6,4.5"/><polygon class="blk-l" points="-20.8,-12.0 0.0,-5.4 0.0,6.6 -20.8,0.0"/><polygon class="blk-r" points="20.8,-12.0 0.0,-5.4 0.0,6.6 20.8,0.0"/><polygon class="blk-t" points="0.0,-18.6 20.8,-12.0 0.0,-5.4 -20.8,-12.0"/></g>
+<text class="fig" x="858" y="244">FIG. 01 · THE LOOP</text>
 </g>
 </svg>

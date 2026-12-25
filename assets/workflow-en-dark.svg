@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="wf-t wf-d" lang="en">
+<title id="wf-t">How I work — the loop</title>
+<desc id="wf-d">Animated diagram of a working loop with seven stations in clockwise order: 01 Scope (files, criteria, risks), 02 Plan (written before code), 03 Approve (human gate, you approve), 04 Implement (small steps, tests first), 05 Verify (fresh evidence), 06 Review (code, security, QA) and 07 Document (decisions, lessons), returning to 01 for the next task.</desc>
+<style><![CDATA[
+:root{--bg:#14181C;--ink:#EDE6D8;--ink-soft:#C6BEAF;--muted:#B3AB9D;--border:#2C3339;--line:#D6CDBD;--node-fill:#1C262E;--accent:#CDB38A;--accent-strong:#DCC49E;--gate-text:#14181C}
+
+    .frame{fill:none;stroke:#2C3339;stroke-width:1}
+    .sheet{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11px;letter-spacing:1.4px;fill:#B3AB9D}
+    .rail{fill:none;stroke:#D6CDBD;stroke-opacity:.22;stroke-width:2}
+    .flow{fill:none;stroke:#DCC49E;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:3 15;animation:flow 1.8s linear infinite}
+    .arrow{fill:none;stroke:#DCC49E;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .node{fill:#1C262E;stroke:#D6CDBD;stroke-width:2}
+    .node-gate{fill:#DCC49E;stroke:#EDE6D8;stroke-width:2}
+    .num{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:15px;font-weight:700;fill:#EDE6D8;text-anchor:middle}
+    .num-gate{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:15px;font-weight:700;fill:#14181C;text-anchor:middle}
+    .st-name{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:17px;font-weight:700;letter-spacing:1.3px;fill:#EDE6D8;text-anchor:middle}
+    .st-sub{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13.5px;fill:#B3AB9D;text-anchor:middle}
+    .halo{fill:none;stroke:#DCC49E;stroke-width:2.2;opacity:0;transform-box:fill-box;transform-origin:center}
+    .statement{font-family:'Rockwell', 'Roboto Slab', 'SuperClarendon', Georgia, 'Times New Roman', serif;font-size:26px;fill:#C6BEAF;text-anchor:middle}
+    .token{offset-path:path("M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z");animation:walk 26.0s linear infinite}
+    .token-core{fill:#DCC49E}
+    .token-halo{fill:#DCC49E;opacity:.16}
+    .h1{animation:halo-1 26.0s linear infinite}
+    .h2{animation:halo-2 26.0s linear infinite}
+    .h3{animation:halo-3 26.0s linear infinite}
+    .h4{animation:halo-4 26.0s linear infinite}
+    .h5{animation:halo-5 26.0s linear infinite}
+    .h6{animation:halo-6 26.0s linear infinite}
+    .h7{animation:halo-7 26.0s linear infinite}
+    .s1{animation:col-1 26.0s linear infinite}
+    .s2{animation:col-2 26.0s linear infinite}
+    .s3{animation:col-3 26.0s linear infinite}
+    .s4{animation:col-4 26.0s linear infinite}
+    .s5{animation:col-5 26.0s linear infinite}
+    .s6{animation:col-6 26.0s linear infinite}
+    .s7{animation:col-7 26.0s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-36}}
+    @keyframes walk{from{offset-distance:0%}to{offset-distance:100%}}
+    @keyframes halo-1{0%,4.72%{opacity:0;transform:scale(.92)}5.62%{opacity:.85;transform:scale(1)}9.22%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-1{0%,4.72%{fill:#EDE6D8}5.62%{fill:#DCC49E}9.62%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-2{0%,17.19%{opacity:0;transform:scale(.92)}18.09%{opacity:.85;transform:scale(1)}21.69%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-2{0%,17.19%{fill:#EDE6D8}18.09%{fill:#DCC49E}22.09%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-3{0%,29.23%{opacity:0;transform:scale(.92)}30.13%{opacity:.85;transform:scale(1)}33.73%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-3{0%,29.23%{fill:#EDE6D8}30.13%{fill:#DCC49E}34.13%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-4{0%,53.73%{opacity:0;transform:scale(.92)}54.63%{opacity:.85;transform:scale(1)}58.23%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-4{0%,53.73%{fill:#EDE6D8}54.63%{fill:#DCC49E}58.63%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-5{0%,64.70%{opacity:0;transform:scale(.92)}65.60%{opacity:.85;transform:scale(1)}69.20%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-5{0%,64.70%{fill:#EDE6D8}65.60%{fill:#DCC49E}69.60%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-6{0%,75.39%{opacity:0;transform:scale(.92)}76.29%{opacity:.85;transform:scale(1)}79.89%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-6{0%,75.39%{fill:#EDE6D8}76.29%{fill:#DCC49E}80.29%{fill:#EDE6D8}100%{fill:#EDE6D8}}@keyframes halo-7{0%,85.20%{opacity:0;transform:scale(.92)}86.10%{opacity:.85;transform:scale(1)}89.70%{opacity:0;transform:scale(1.95)}100%{opacity:0;transform:scale(1.95)}}@keyframes col-7{0%,85.20%{fill:#EDE6D8}86.10%{fill:#DCC49E}90.10%{fill:#EDE6D8}100%{fill:#EDE6D8}}
+    @media (prefers-reduced-motion:reduce){
+      *{animation:none!important}
+      .token{display:none}
+    }
+    
+]]></style>
+<defs>
+<clipPath id="wf-clip"><rect width="1200" height="440" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#wf-clip)">
+<rect width="1200" height="440" fill="#14181C"/>
+<rect class="frame" x="18" y="18" width="1164" height="404" rx="6"/>
+
+<path class="rail" d="M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z"/>
+<path class="flow" d="M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z"/>
+<path class="arrow" d="M 696.0,135.0 L 701.0,140.0 L 696.0,145.0 M 1091.0,224.0 L 1096.0,229.0 L 1101.0,224.0 M 575.0,313.0 L 570.0,318.0 L 575.0,323.0 M 99.0,234.0 L 104.0,229.0 L 109.0,234.0"/>
+<circle class="node" cx="286" cy="140" r="21"/><text class="num" x="286" y="145.4">01</text><circle class="halo h1" cx="286" cy="140" r="21"/><text class="st-name s1" x="286" y="78">SCOPE</text><text class="st-sub" x="286" y="97">files · criteria · risks</text><circle class="node" cx="566" cy="140" r="21"/><text class="num" x="566" y="145.4">02</text><circle class="halo h2" cx="566" cy="140" r="21"/><text class="st-name s2" x="566" y="78">PLAN</text><text class="st-sub" x="566" y="97">written before code</text><rect class="node-gate" x="819.0" y="123.0" width="34" height="34" transform="rotate(45 836 140)" rx="4"/><text class="num-gate" x="836" y="145.4">03</text><circle class="halo h3" cx="836" cy="140" r="21"/><text class="st-name s3" x="836" y="78">APPROVE</text><text class="st-sub" x="836" y="97">human gate · you approve</text><circle class="node" cx="936" cy="318" r="21"/><text class="num" x="936" y="323.4">04</text><circle class="halo h4" cx="936" cy="318" r="21"/><text class="st-name s4" x="936" y="364">IMPLEMENT</text><text class="st-sub" x="936" y="383">small steps · tests first</text><circle class="node" cx="690" cy="318" r="21"/><text class="num" x="690" y="323.4">05</text><circle class="halo h5" cx="690" cy="318" r="21"/><text class="st-name s5" x="690" y="364">VERIFY</text><text class="st-sub" x="690" y="383">fresh evidence</text><circle class="node" cx="450" cy="318" r="21"/><text class="num" x="450" y="323.4">06</text><circle class="halo h6" cx="450" cy="318" r="21"/><text class="st-name s6" x="450" y="364">REVIEW</text><text class="st-sub" x="450" y="383">code · security · QA</text><circle class="node" cx="230" cy="318" r="21"/><text class="num" x="230" y="323.4">07</text><circle class="halo h7" cx="230" cy="318" r="21"/><text class="st-name s7" x="230" y="364">DOCUMENT</text><text class="st-sub" x="230" y="383">decisions · lessons</text>
+<g class="token">
+  <circle class="token-halo" r="13"/>
+  <circle class="token-core" r="6.2"/>
+</g>
+<text class="statement" x="600.0" y="237.0">one task, one loop — evidence at every step</text>
+<text class="sheet" x="48" y="408">LF · WORKFLOW · 01/01 · 2026</text>
+</g>
+</svg>

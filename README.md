@@ -5,7 +5,7 @@
 <a href="https://leandro-fernandes-portfolio.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-en-dark.svg" />
-    <img src="./assets/banner-en.svg" alt="Engineering-drawing banner: an exploded isometric stack with three layers — 01 Data (Oracle, SQL), 02 Logic (PHP, Python, Node) and 03 Interface (React, TypeScript) — beside the name Leandro Fernandes, Full-Stack Developer, Contagem, MG, Brazil." width="100%" />
+    <img src="./assets/banner-en.svg" alt="Engineering-sheet banner: an isometric conveyor loop with four work blocks moving around the track — systems end to end, planned, built, verified and documented with AI agents. Leandro Fernandes, Full-Stack Developer, Contagem, MG, Brazil." width="100%" />
   </picture>
 </a>
 
@@ -15,58 +15,26 @@
 
 </div>
 
-## About
+## How I work
 
-I'm a Full-Stack Developer and Software Engineering student at **CNH Industrial**, where I build and maintain internal systems used by different departments every day — from the Oracle database and PHP/JavaScript backends to the interface, the integrations and the documentation.
+<div align="center">
 
-I started in logistics operations, moved through process analysis and data, and since 2025 work as a systems analyst and developer. That path is why I start with the business rule and the data before the code: the main system I maintain is used by about **200 people**, and it only holds up if it matches how the operation actually runs.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-en-dark.svg" />
+  <img src="./assets/workflow-en.svg" alt="Animated diagram of a working loop with seven stations: 01 Scope (files, criteria, risks), 02 Plan (written before code), 03 Approve (human gate), 04 Implement (small steps, tests first), 05 Verify (fresh evidence), 06 Review (code, security, QA) and 07 Document (decisions, lessons), returning to 01 for the next task." width="100%" />
+</picture>
 
-I care about software that works, is **secure by design**, stays clear enough to change, and is documented well enough to be handed over.
+</div>
 
-## Experience
+I'm a full-stack developer at **CNH Industrial**, building internal systems from the Oracle data to the interface. AI agents do most of the typing; I keep the scope, the decisions and the evidence.
 
-### CNH Industrial — Systems Analyst / Developer
-<sub>Mar 2025 – present</sub>
+Every task runs the same loop: **scope** the change, **plan** files, criteria and risks, **approve** the plan, **implement** in small tested steps, **verify** with fresh evidence, **review** code and security, then **document** decisions and lessons for the next task. Nothing counts as done because an agent said so.
 
-- Build and maintain internal web applications in **PHP, JavaScript, HTML and CSS**, from database to interface.
-- Write and optimize **Oracle SQL / PL/SQL** queries and database routines; model and analyze corporate data.
-- Automate manual work with **Python, RPA and Selenium**, integrate components and keep the technical documentation current.
-- The main system under my responsibility serves approximately **200 users** across departments.
+The loop is the **[LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)**: 11 agent roles, 6 workflows, 6 protocols and 9 schemas that keep planning, architecture, review and documentation consistent from project to project. Each project consumes the framework read-only — its own decisions and history stay in its repository, next to the code.
 
-### CNH Industrial — Logistics Process Analyst
-<sub>Apr 2022 – Mar 2025</sub>
+## What I work with
 
-- Built and monitored KPIs on stock data with **SQL, Excel, Power BI and Python**.
-- Traced systemic inconsistencies in operational data and automated routine tasks to cut manual work.
-
-### CNH Industrial — Logistics Operations Assistant
-<sub>Feb 2020 – Apr 2022</sub>
-
-- Materials control, receiving, storage and movements; data checks and support for daily operations.
-
-## Selected work
-
-### [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)
-`Python · AI-assisted engineering · documentation`
-
-A vendor-neutral framework for AI-assisted software engineering: specialized agent roles, workflows, protocols, schemas and project templates that keep planning, architecture, review and decisions consistent across projects. **Design choice:** project-specific decisions stay in the client repository, while the framework is consumed read-only — so upgrading it never overwrites a project's own history.
-
-### [EngendrarSystem](https://github.com/LeandroFernandess/EngendrarSystem) · [live site](https://engendrar-system.vercel.app)
-`TypeScript · Node.js · React · Three.js · GSAP`
-
-Corporate and lead-generation website for Engendrar Soluções Mecânicas. **Design choice:** an Express + TypeScript server renders per-route SEO HTML around a React SPA and proxies IBGE state and city lookups with a static fallback; 3D previews load on demand, at most two at a time, so the first paint stays fast.
-
-### [LF-System — 3D Room](https://github.com/LeandroFernandess/LF-System)
-`React · TypeScript · Three.js`
-
-A bilingual 3D room you enter by ringing a bell: move the camera, pull books from the shelves and open the monitor to explore the LF Engineering System.
-
-### [SIGP v2 — Personal Management](https://github.com/LeandroFernandess/SIGP_V2)
-`JavaScript · Firebase`
-
-A modular single-page workspace for finances, notes, documents, workouts and medical exams, with per-user data isolation and an AI-generated email digest.
-
-## Stack
+**AI engineering** — Claude Code · OpenCode · Antigravity · Hermes Agent — 11 agents, 224 skills, 5 MCP servers and 15 plugins in the LF Engineering Framework.
 
 **Core** — PHP · JavaScript · SQL / PL/SQL · Oracle · Python · Django · Flask · HTML5 · CSS3 · Bootstrap · Git
 
@@ -74,17 +42,14 @@ A modular single-page workspace for finances, notes, documents, workouts and med
 
 **Studying** — Java · C# · .NET · software architecture, security and quality
 
-## AI-assisted engineering
+**Documentation** — every project ships its own README, architecture, ADRs, PRD and decision records in the repository.
 
-AI is part of how I build, with a process around it. Day to day I work with **Claude Code, OpenCode, Antigravity and Hermes Agent** inside the [LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework): 11 specialized agents, 220 skills, 5 MCP servers and 15 plugins covering planning, design review, implementation, security review and documentation.
+## Selected work
 
-The rule is the same every time: classify the task, plan scope and acceptance criteria, get human approval, implement with tests, review, document, and feed the lessons back into the framework. Evidence comes before automation — an agent has to say what it read, changed and verified, and never invent a result.
-
-## How I build
-
-My order of priorities: **functionality → security → clarity and maintainability → performance → user experience → elegance of implementation**.
-
-> Good software is more than code: it is organization, documentation, consistent standards and well-founded technical decisions.
+- **[LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)** `Python` — the vendor-neutral framework behind the loop: agent roles, workflows, protocols, schemas and project templates.
+- **[EngendrarSystem](https://github.com/LeandroFernandess/EngendrarSystem) · [live](https://engendrar-system.vercel.app)** `TypeScript · React · Three.js` — corporate site and lead generation for Engendrar, with per-route SEO rendering, IBGE lookups and on-demand 3D previews.
+- **[LF-System](https://github.com/LeandroFernandess/LF-System)** `React · TypeScript · Three.js` — a bilingual 3D room you explore to see how the framework is organized.
+- **[SIGP v2](https://github.com/LeandroFernandess/SIGP_V2)** `JavaScript · Firebase` — a personal management workspace for finances, notes, documents, workouts and exams, with per-user data isolation.
 
 ## GitHub activity
 
@@ -101,7 +66,7 @@ My order of priorities: **functionality → security → clarity and maintainabi
 
 <div align="center">
 
-I'm open to connections, knowledge exchange and conversations about backend, automation and AI-assisted software engineering.
+Open to connections and conversations about backend, automation and AI-assisted software engineering.
 
 [Portfolio](https://leandro-fernandes-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/leandro-fernandes-951ab3189) · [Email](mailto:leandrofernandes1600@gmail.com)
 
