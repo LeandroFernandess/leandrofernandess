@@ -72,8 +72,6 @@ COPY = {
         "tag1": "Systems end to end — planned, built,",
         "tag2": "verified and documented with AI agents.",
         "foot": "PHP · PYTHON · TYPESCRIPT · ORACLE · CLAUDE CODE",
-        "fig": "FIG. 01 · THE LOOP",
-        "sheet": "LF · SHEET 01/01 · 2026",
     },
     "pt": {
         "lang": "pt-BR", "file": "banner-pt.svg",
@@ -88,8 +86,6 @@ COPY = {
         "tag1": "Sistemas de ponta a ponta — planejados,",
         "tag2": "construídos, verificados e documentados com IA.",
         "foot": "PHP · PYTHON · TYPESCRIPT · ORACLE · CLAUDE CODE",
-        "fig": "FIG. 01 · O LOOP",
-        "sheet": "LF · PRANCHA 01/01 · 2026",
     },
 }
 
@@ -218,8 +214,6 @@ def build_css(path_d):
     .name{{font-family:{SERIF};font-weight:700;font-size:86px;fill:var(--ink)}}
     .tagline{{font-family:{SANS};font-size:20px;fill:var(--ink-soft)}}
     .foot{{font-family:{MONO};font-size:13px;letter-spacing:.3px;fill:var(--muted)}}
-    .sheet{{font-family:{MONO};font-size:11.5px;letter-spacing:1.4px;fill:var(--muted)}}
-    .fig{{font-family:{MONO};font-size:11.5px;letter-spacing:1.8px;fill:var(--muted);text-anchor:middle}}
     .arrow{{fill:none;stroke:var(--accent-strong);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}}
     .blk-sh{{fill:var(--shadow);opacity:var(--shadow-op)}}
     .frame{{fill:none;stroke:var(--border);stroke-width:1}}
@@ -270,8 +264,6 @@ def build(lang, theme_name):
 <rect width="{W}" height="{H}" fill="var(--bg)"/>
 <rect class="frame" x="20" y="20" width="{W - 40}" height="{H - 40}" rx="6"/>
 
-<text class="sheet" x="{W - 48}" y="52" text-anchor="end">{c["sheet"]}</text>
-
 <text class="overline" x="64" y="98">{c["overline"]}</text>
 <text class="name" x="60" y="190">{c["name1"]}</text>
 <text class="name" x="60" y="264">{c["name2"]}</text>
@@ -288,7 +280,6 @@ def build(lang, theme_name):
 <path class="flow" d="{centre_d}"/>
 <path class="arrow" d="{direction_marks(centre)}"/>
 {blocks}
-<text class="fig" x="{CX}" y="{CY + 4}">{c["fig"]}</text>
 </g>"""
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="bn-t bn-d" lang="{c["lang"]}">

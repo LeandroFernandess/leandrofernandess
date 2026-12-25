@@ -5,18 +5,18 @@
 :root{--bg:#F2EDE4;--ink:#14181C;--ink-soft:#4A4640;--muted:#565046;--border:#D7CFC1;--line:#14181C;--node-fill:#FBF8F1;--accent:#B99C73;--accent-strong:#644C29;--gate-text:#F2EDE4}
 
     .frame{fill:none;stroke:#D7CFC1;stroke-width:1}
-    .sheet{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11px;letter-spacing:1.4px;fill:#565046}
+    .sheet{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:1.4px;fill:#565046}
     .rail{fill:none;stroke:#14181C;stroke-opacity:.22;stroke-width:2}
     .flow{fill:none;stroke:#644C29;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:3 15;animation:flow 1.8s linear infinite}
     .arrow{fill:none;stroke:#644C29;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
     .node{fill:#FBF8F1;stroke:#14181C;stroke-width:2}
     .node-gate{fill:#644C29;stroke:#14181C;stroke-width:2}
-    .num{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:15px;font-weight:700;fill:#14181C;text-anchor:middle}
-    .num-gate{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:15px;font-weight:700;fill:#F2EDE4;text-anchor:middle}
-    .st-name{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:17px;font-weight:700;letter-spacing:1.3px;fill:#14181C;text-anchor:middle}
-    .st-sub{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:13.5px;fill:#565046;text-anchor:middle}
+    .num{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:16px;font-weight:700;fill:#14181C;text-anchor:middle}
+    .num-gate{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:16px;font-weight:700;fill:#F2EDE4;text-anchor:middle}
+    .st-name{font-family:'Martian Mono', ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;font-size:19px;font-weight:700;letter-spacing:1.3px;fill:#14181C;text-anchor:middle}
+    .st-sub{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:15px;fill:#565046;text-anchor:middle}
     .halo{fill:none;stroke:#644C29;stroke-width:2.2;opacity:0;transform-box:fill-box;transform-origin:center}
-    .statement{font-family:'Rockwell', 'Roboto Slab', 'SuperClarendon', Georgia, 'Times New Roman', serif;font-size:26px;fill:#4A4640;text-anchor:middle}
+    .statement{font-family:'Rockwell', 'Roboto Slab', 'SuperClarendon', Georgia, 'Times New Roman', serif;font-size:27px;fill:#4A4640;text-anchor:middle}
     .token{offset-path:path("M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z");animation:walk 26.0s linear infinite}
     .token-core{fill:#644C29}
     .token-halo{fill:#644C29;opacity:.16}
@@ -53,12 +53,12 @@
 <path class="rail" d="M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z"/>
 <path class="flow" d="M 160,140 L 1040,140 A 56,56 0 0 1 1096,196 L 1096,262 A 56,56 0 0 1 1040,318 L 160,318 A 56,56 0 0 1 104,262 L 104,196 A 56,56 0 0 1 160,140 Z"/>
 <path class="arrow" d="M 696.0,135.0 L 701.0,140.0 L 696.0,145.0 M 1091.0,224.0 L 1096.0,229.0 L 1101.0,224.0 M 575.0,313.0 L 570.0,318.0 L 575.0,323.0 M 99.0,234.0 L 104.0,229.0 L 109.0,234.0"/>
-<circle class="node" cx="286" cy="140" r="21"/><text class="num" x="286" y="145.4">01</text><circle class="halo h1" cx="286" cy="140" r="21"/><text class="st-name s1" x="286" y="78">SCOPE</text><text class="st-sub" x="286" y="97">files · criteria · risks</text><circle class="node" cx="566" cy="140" r="21"/><text class="num" x="566" y="145.4">02</text><circle class="halo h2" cx="566" cy="140" r="21"/><text class="st-name s2" x="566" y="78">PLAN</text><text class="st-sub" x="566" y="97">written before code</text><rect class="node-gate" x="819.0" y="123.0" width="34" height="34" transform="rotate(45 836 140)" rx="4"/><text class="num-gate" x="836" y="145.4">03</text><circle class="halo h3" cx="836" cy="140" r="21"/><text class="st-name s3" x="836" y="78">APPROVE</text><text class="st-sub" x="836" y="97">human gate · you approve</text><circle class="node" cx="936" cy="318" r="21"/><text class="num" x="936" y="323.4">04</text><circle class="halo h4" cx="936" cy="318" r="21"/><text class="st-name s4" x="936" y="364">IMPLEMENT</text><text class="st-sub" x="936" y="383">small steps · tests first</text><circle class="node" cx="690" cy="318" r="21"/><text class="num" x="690" y="323.4">05</text><circle class="halo h5" cx="690" cy="318" r="21"/><text class="st-name s5" x="690" y="364">VERIFY</text><text class="st-sub" x="690" y="383">fresh evidence</text><circle class="node" cx="450" cy="318" r="21"/><text class="num" x="450" y="323.4">06</text><circle class="halo h6" cx="450" cy="318" r="21"/><text class="st-name s6" x="450" y="364">REVIEW</text><text class="st-sub" x="450" y="383">code · security · QA</text><circle class="node" cx="230" cy="318" r="21"/><text class="num" x="230" y="323.4">07</text><circle class="halo h7" cx="230" cy="318" r="21"/><text class="st-name s7" x="230" y="364">DOCUMENT</text><text class="st-sub" x="230" y="383">decisions · lessons</text>
+<circle class="node" cx="286" cy="140" r="21"/><text class="num" x="286" y="145.4">01</text><circle class="halo h1" cx="286" cy="140" r="21"/><text class="st-name s1" x="286" y="76">SCOPE</text><text class="st-sub" x="286" y="99">files · criteria · risks</text><circle class="node" cx="566" cy="140" r="21"/><text class="num" x="566" y="145.4">02</text><circle class="halo h2" cx="566" cy="140" r="21"/><text class="st-name s2" x="566" y="76">PLAN</text><text class="st-sub" x="566" y="99">written before code</text><rect class="node-gate" x="819.0" y="123.0" width="34" height="34" transform="rotate(45 836 140)" rx="4"/><text class="num-gate" x="836" y="145.4">03</text><circle class="halo h3" cx="836" cy="140" r="21"/><text class="st-name s3" x="836" y="76">APPROVE</text><text class="st-sub" x="836" y="99">human gate · you approve</text><circle class="node" cx="936" cy="318" r="21"/><text class="num" x="936" y="323.4">04</text><circle class="halo h4" cx="936" cy="318" r="21"/><text class="st-name s4" x="936" y="366">IMPLEMENT</text><text class="st-sub" x="936" y="388">small steps · tests first</text><circle class="node" cx="690" cy="318" r="21"/><text class="num" x="690" y="323.4">05</text><circle class="halo h5" cx="690" cy="318" r="21"/><text class="st-name s5" x="690" y="366">VERIFY</text><text class="st-sub" x="690" y="388">fresh evidence</text><circle class="node" cx="450" cy="318" r="21"/><text class="num" x="450" y="323.4">06</text><circle class="halo h6" cx="450" cy="318" r="21"/><text class="st-name s6" x="450" y="366">REVIEW</text><text class="st-sub" x="450" y="388">code · security · QA</text><circle class="node" cx="230" cy="318" r="21"/><text class="num" x="230" y="323.4">07</text><circle class="halo h7" cx="230" cy="318" r="21"/><text class="st-name s7" x="230" y="366">DOCUMENT</text><text class="st-sub" x="230" y="388">decisions · lessons</text>
 <g class="token">
   <circle class="token-halo" r="13"/>
   <circle class="token-core" r="6.2"/>
 </g>
 <text class="statement" x="600.0" y="237.0">one task, one loop — evidence at every step</text>
-<text class="sheet" x="48" y="408">LF · WORKFLOW · 01/01 · 2026</text>
+<text class="sheet" x="48" y="408">LF ENGINEERING FRAMEWORK · 2026</text>
 </g>
 </svg>

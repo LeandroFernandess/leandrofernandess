@@ -53,7 +53,7 @@ COPY = {
                  "evidence), 06 Review (code, security, QA) and 07 Document "
                  "(decisions, lessons), returning to 01 for the next task."),
         "statement": "one task, one loop — evidence at every step",
-        "sheet": "LF · WORKFLOW · 01/01 · 2026",
+        "sheet": "LF ENGINEERING FRAMEWORK · 2026",
         "stations": [
             ("01", "SCOPE", "files · criteria · risks"),
             ("02", "PLAN", "written before code"),
@@ -75,7 +75,7 @@ COPY = {
                  "(código, segurança, QA) e 07 Documentar (decisões, lições), "
                  "voltando a 01 para a próxima tarefa."),
         "statement": "uma tarefa, um loop — evidência em cada etapa",
-        "sheet": "LF · WORKFLOW · 01/01 · 2026",
+        "sheet": "LF ENGINEERING FRAMEWORK · 2026",
         "stations": [
             ("01", "DELIMITAR", "arquivos · critérios · riscos"),
             ("02", "PLANEJAR", "escrito antes do código"),
@@ -159,18 +159,18 @@ def build_css(path_d, stations):
         kfs.append(colour_kf(i, frac))
     return f"""
     .frame{{fill:none;stroke:var(--border);stroke-width:1}}
-    .sheet{{font-family:{MONO};font-size:11px;letter-spacing:1.4px;fill:var(--muted)}}
+    .sheet{{font-family:{MONO};font-size:11.5px;letter-spacing:1.4px;fill:var(--muted)}}
     .rail{{fill:none;stroke:var(--line);stroke-opacity:.22;stroke-width:2}}
     .flow{{fill:none;stroke:var(--accent-strong);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:3 15;animation:flow 1.8s linear infinite}}
     .arrow{{fill:none;stroke:var(--accent-strong);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}}
     .node{{fill:var(--node-fill);stroke:var(--line);stroke-width:2}}
     .node-gate{{fill:var(--accent-strong);stroke:var(--ink);stroke-width:2}}
-    .num{{font-family:{MONO};font-size:15px;font-weight:700;fill:var(--ink);text-anchor:middle}}
-    .num-gate{{font-family:{MONO};font-size:15px;font-weight:700;fill:var(--gate-text);text-anchor:middle}}
-    .st-name{{font-family:{MONO};font-size:17px;font-weight:700;letter-spacing:1.3px;fill:var(--ink);text-anchor:middle}}
-    .st-sub{{font-family:{SANS};font-size:13.5px;fill:var(--muted);text-anchor:middle}}
+    .num{{font-family:{MONO};font-size:16px;font-weight:700;fill:var(--ink);text-anchor:middle}}
+    .num-gate{{font-family:{MONO};font-size:16px;font-weight:700;fill:var(--gate-text);text-anchor:middle}}
+    .st-name{{font-family:{MONO};font-size:19px;font-weight:700;letter-spacing:1.3px;fill:var(--ink);text-anchor:middle}}
+    .st-sub{{font-family:{SANS};font-size:15px;fill:var(--muted);text-anchor:middle}}
     .halo{{fill:none;stroke:var(--accent-strong);stroke-width:2.2;opacity:0;transform-box:fill-box;transform-origin:center}}
-    .statement{{font-family:{SERIF};font-size:26px;fill:var(--ink-soft);text-anchor:middle}}
+    .statement{{font-family:{SERIF};font-size:27px;fill:var(--ink-soft);text-anchor:middle}}
     .token{{offset-path:path("{path_d}");animation:walk {DUR}s linear infinite}}
     .token-core{{fill:var(--accent-strong)}}
     .token-halo{{fill:var(--accent-strong);opacity:.16}}
@@ -215,9 +215,9 @@ def build(lang, theme_name):
     for i, (x, y, frac) in enumerate(stations, 1):
         top = i <= 3
         if top:
-            name_y, sub_y = Y0 - 62, Y0 - 43
+            name_y, sub_y = Y0 - 64, Y0 - 41
         else:
-            name_y, sub_y = Y1 + 46, Y1 + 65
+            name_y, sub_y = Y1 + 48, Y1 + 70
         num, name, sub = c["stations"][i - 1]
 
         if i == 3:  # human gate: diamond
