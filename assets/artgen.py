@@ -1,13 +1,15 @@
-"""Regenerate every SVG in assets/ (hero, workflow diagram, project cards).
+"""Regenerate every SVG in assets/ (banner, about art, workflow diagram, cards).
 
-Usage: python3 assets/artgen.py
-No external dependencies; writes files next to this script.
+Usage: uv run --with fonttools python3 assets/artgen.py
+(fontTools is only needed for the banner lettering; the fonts are downloaded
+from Google Fonts / JetBrains on first use into assets/fonts/ and ignored by git.)
 """
 
 from pathlib import Path
 
+import gen_banner
 import gen_cards
-import gen_hero
+import gen_scene
 import gen_workflow
 
 OUT = Path(__file__).resolve().parent
@@ -22,7 +24,10 @@ def main():
     for lang in ("en", "pt"):
         for theme in ("light", "dark"):
             suffix = "-dark" if theme == "dark" else ""
-            _write(f"hero-{lang}{suffix}.svg", gen_hero.build_hero(theme, lang))
+            _write(f"banner-{lang}{suffix}.svg", gen_banner.build_banner(theme, lang))
+    for theme in ("light", "dark"):
+        suffix = "-dark" if theme == "dark" else ""
+        _write(f"about{suffix}.svg", gen_scene.build_about(theme).svg(scale=4))
     for lang in ("en", "pt"):
         for theme in ("light", "dark"):
             suffix = "-dark" if theme == "dark" else ""

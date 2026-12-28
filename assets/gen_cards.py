@@ -18,6 +18,8 @@ DARK = dict(
     card="#151B21", border="#2A333C", eyebrow="#C9A066", title="#EDE6D8",
     desc="#B4AB99", chip="#1D242B", chipEdge="#35404B", chipText="#D6CCB7",
     ctaTextLink="#DCC49E", pillBg="#0B1015", pillEdge="#46535F", pillText="#F0E9DA",
+    uiPanel="#1C252E", uiPanelLight="#141B22", uiEdge="#3A4652", uiInk="#8E8574",
+    roomFloor="#1A232C", roomWallL="#202A34", roomWallR="#17202A",
 )
 
 LIGHT = dict(
@@ -31,6 +33,8 @@ LIGHT = dict(
     card="#FBF8F1", border="#D9CDB7", eyebrow="#775C36", title="#1B1F24",
     desc="#544A3D", chip="#F2EBDD", chipEdge="#D5C6AB", chipText="#3C342A",
     ctaTextLink="#7A6039", pillBg="#F4EDDF", pillEdge="#C4B398", pillText="#2E271E",
+    uiPanel="#EADFCB", uiPanelLight="#F7F1E4", uiEdge="#C9B897", uiInk="#8C7750",
+    roomFloor="#DDCDAF", roomWallL="#EFE4D1", roomWallR="#E7DAC3",
 )
 
 
@@ -183,6 +187,71 @@ def scene_engendrar(p):
     return cv
 
 
+def scene_sigp(p):
+    cv = frame_scene(p)
+    stars(cv, p, [(8, 7), (20, 12), (31, 5), (122, 8), (136, 14), (142, 6)])
+    hill(cv, 41, 1.2, 60, 0.8, p["hill"])
+    wx, wy, ww, wh = 34, 5, 82, 32
+    rounded_panel(cv, wx, wy, ww, wh, p["win"], p["winEdge"], 2)
+    cv.rect(wx + 2, wy + 1, ww - 4, 5, p["winBar"])
+    for i, col in enumerate((p["accent"], p["node"], p["winEdge"])):
+        cv.rect(wx + 5 + i * 4, wy + 3, 2, 2, col)
+    cv.rect(wx + ww - 12, wy + 3, 8, 2, p["winEdge"])
+    # sidebar
+    cv.rect(wx + 3, wy + 8, 12, 22, p["uiPanel"])
+    for row in range(4):
+        yy = wy + 10 + row * 5
+        cv.rect(wx + 5, yy, 2, 2, p["accent"] if row == 0 else p["node"])
+        cv.rect(wx + 9, yy, 4, 1, p["uiInk"])
+    # dashboard tiles: 3 x 2
+    for row in range(2):
+        for col in range(3):
+            tx = wx + 18 + col * 20
+            ty = wy + 9 + row * 11
+            rounded_panel(cv, tx, ty, 18, 9, p["uiPanelLight"], p["uiEdge"], 1)
+            cv.rect(tx + 3, ty + 2, 3, 3, p["accent"] if (row, col) == (0, 0) else p["node"])
+            cv.rect(tx + 8, ty + 2, 7, 1, p["uiInk"])
+            cv.rect(tx + 3, ty + 6, 12, 1, p["uiEdge"])
+    return cv
+
+
+def scene_lfsystem(p):
+    cv = frame_scene(p)
+    stars(cv, p, [(8, 6), (18, 12), (30, 5), (120, 26), (132, 30), (10, 24), (140, 18)])
+    hill(cv, 41, 1.2, 60, 0.8, p["hill"])
+    wx, wy, ww, wh = 34, 5, 82, 32
+    rounded_panel(cv, wx, wy, ww, wh, p["win"], p["winEdge"], 2)
+    cv.rect(wx + 2, wy + 1, ww - 4, 5, p["winBar"])
+    for i, col in enumerate((p["accent"], p["node"], p["winEdge"])):
+        cv.rect(wx + 5 + i * 4, wy + 3, 2, 2, col)
+    cv.rect(wx + ww - 12, wy + 3, 8, 2, p["winEdge"])
+    # the entrance: wall, floor, door, doormat and doorbell
+    cv.rect(wx + 2, wy + 6, ww - 4, 17, p["roomWallL"])       # wall, y 11..27
+    cv.rect(wx + 2, wy + 23, ww - 4, 8, p["roomFloor"])       # floor, y 28..35
+    cv.rect(wx + 2, wy + 23, ww - 4, 1, p["cream"])           # baseboard
+    # door
+    cv.rect(53, 12, 26, 16, p["cream"])
+    cv.rect(55, 14, 22, 14, p["face"])
+    cv.poly([(77, 14), (77, 28), (73, 28), (73, 14)], p["faceSide"])
+    cv.rect(58, 17, 12, 8, p["win"])
+    cv.rect(58, 17, 12, 1, p["winEdge"])
+    cv.rect(58, 24, 12, 1, p["winEdge"])
+    cv.rect(71, 21, 2, 3, p["accent"])
+    # doormat: PT | EN
+    cv.rect(52, 30, 28, 5, p["chip"])
+    cv.rect(52, 30, 28, 1, p["uiEdge"])
+    cv.rect(52, 34, 28, 1, p["uiEdge"])
+    cv.text("PT", 55, 30, 1, p["cream"], "3")
+    cv.rect(64, 31, 1, 3, p["uiEdge"])
+    cv.text("EN", 67, 30, 1, p["cream"], "3")
+    # wall sign and doorbell
+    cv.text("LF", 84, 15, 1, p["cream"], "5")
+    cv.rect(86, 22, 5, 5, p["chip"])
+    cv.rect(88, 23, 2, 2, p["accent"])
+    cv.rect(87, 25, 3, 1, p["uiEdge"])
+    return cv
+
+
 def chip_row(x, y, labels, p):
     out = []
     for label in labels:
@@ -233,6 +302,42 @@ CARDS = {
         chips=["REACT", "THREE.JS", "EXPRESS"],
         cta={"en": "Live site ↗", "pt": "Site ao vivo ↗"},
         scene=scene_engendrar,
+    ),
+    "sigp": dict(
+        pill="PROJECT / 03",
+        eyebrow={"en": "PERSONAL SYSTEM · DJANGO", "pt": "SISTEMA PESSOAL · DJANGO"},
+        title="SIGP v3",
+        desc={
+            "en": [
+                "Personal management system: Django REST API,",
+                "React SPA, PostgreSQL and Swarm deploys.",
+            ],
+            "pt": [
+                "Sistema de gestão pessoal: API Django REST,",
+                "SPA em React, PostgreSQL e deploy em Swarm.",
+            ],
+        },
+        chips=["DJANGO", "REACT", "POSTGRES"],
+        cta={"en": "Repository ↗", "pt": "Repositório ↗"},
+        scene=scene_sigp,
+    ),
+    "lfsystem": dict(
+        pill="PROJECT / 04",
+        eyebrow={"en": "EXPERIMENT · THREE.JS", "pt": "EXPERIMENTO · THREE.JS"},
+        title="LF-System",
+        desc={
+            "en": [
+                "Bilingual 3D room in React and Three.js —",
+                "walk through the system and read it.",
+            ],
+            "pt": [
+                "Quarto 3D bilíngue em React e Three.js —",
+                "percorra o sistema e leia o conteúdo.",
+            ],
+        },
+        chips=["REACT", "THREE.JS", "VITE"],
+        cta={"en": "Repository ↗", "pt": "Repositório ↗"},
+        scene=scene_lfsystem,
     ),
 }
 
