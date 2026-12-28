@@ -235,6 +235,57 @@ def build_scene(theme="dark"):
     return cv
 
 
+def build_footer(theme="dark"):
+    """400 x 45 grid (1600 x 180 px) — closing horizon strip."""
+    p = DARK if theme == "dark" else LIGHT
+    cv = Canvas(400, 45)
+
+    cv.rect(0, 0, 400, 14, p["sky"][0])
+    cv.rect(0, 14, 400, 12, p["sky"][1])
+    cv.rect(0, 26, 400, 19, p["sky"][2])
+
+    draw_moon(cv, p, 349, 11, 7)
+    stars_and_sky(cv, p, random.Random(53), 46, (4, 396), (2, 24), moon=(349, 11, 7),
+                  avoid=(60, 6, 160, 44))
+
+    hill(cv, 31, 1.8, 90, 0.4, p["hillFar"])
+    hill(cv, 36, 1.8, 64, 2.2, p["hillMid"])
+    for tx, th in ((8, 8), (20, 11), (32, 7), (386, 10), (376, 7), (397, 8)):
+        base = int(round(36 + 1.8 * math.sin(2 * math.pi * tx / 64 + 2.2)))
+        pine(cv, tx, base + 1, th, p["tree"])
+
+    hill(cv, 41, 0.6, 200, 1.0, p["ground"])
+
+    dx0, dx1 = 66, 158
+    cv.rect(dx0, 35, dx1 - dx0, 2, p["deskTop"])
+    cv.rect(dx0, 37, dx1 - dx0, 2, p["desk"])
+    cv.rect(dx0 + 4, 39, 4, 5, p["legs"])
+    cv.rect(dx1 - 8, 39, 4, 5, p["legs"])
+    cv.rect(dx0 + 3, 44, 6, 1, p["floorShadow"])
+    cv.rect(dx1 - 9, 44, 6, 1, p["floorShadow"])
+    cv.rect(dx0 + 4, 39, 4, 1, p["deskTop"])
+    cv.rect(dx1 - 8, 39, 4, 1, p["deskTop"])
+
+    mx0, my0 = 92, 19
+    cv.frame(mx0 - 2, my0 - 2, 34, 20, p["glow"])
+    cv.rect(mx0, my0, 30, 16, p["bezel"])
+    cv.rect(mx0, my0, 30, 1, p["bezelLight"])
+    cv.rect(mx0, my0, 1, 16, p["bezelLight"])
+    cv.rect(mx0 + 3, my0 + 3, 24, 10, p["screen"])
+    ink = p["screenInk"]
+    cv.rect(mx0 + 5, my0 + 5, 14, 1, ink)
+    cv.rect(mx0 + 5, my0 + 8, 18, 1, ink)
+    cv.rect(mx0 + 5, my0 + 11, 10, 1, p["screenDim"])
+    cv.rect(mx0 + 11, my0 + 16, 8, 2, p["bezel"])
+    cv.rect(mx0 + 6, my0 + 18, 18, 1, p["bezel"])
+    cv.rect(mx0 + 5, my0 + 19, 20, 1, p["shadow"])
+
+    stamp(cv, robot_sprite(p), 70, 13, p["outline"])
+    stamp(cv, mug_sprite(p), 126, 26, p["outline"])
+    stamp(cv, plant_sprite(p), 136, 14, p["outline"])
+    return cv
+
+
 def build_about(theme="dark"):
     """84 x 104 grid (336 x 416 px) — portrait companion for the About section."""
     p = DARK if theme == "dark" else LIGHT

@@ -28,6 +28,7 @@ def main():
     for theme in ("light", "dark"):
         suffix = "-dark" if theme == "dark" else ""
         _write(f"about{suffix}.svg", gen_scene.build_about(theme).svg(scale=4))
+        _write(f"footer{suffix}.svg", gen_scene.build_footer(theme).svg(scale=4))
     for lang in ("en", "pt"):
         for theme in ("light", "dark"):
             suffix = "-dark" if theme == "dark" else ""

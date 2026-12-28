@@ -238,12 +238,11 @@ def scene_lfsystem(p):
     cv.rect(58, 24, 12, 1, p["winEdge"])
     cv.rect(71, 21, 2, 3, p["accent"])
     # doormat: PT | EN
-    cv.rect(52, 30, 28, 5, p["chip"])
-    cv.rect(52, 30, 28, 1, p["uiEdge"])
-    cv.rect(52, 34, 28, 1, p["uiEdge"])
-    cv.text("PT", 55, 30, 1, p["cream"], "3")
-    cv.rect(64, 31, 1, 3, p["uiEdge"])
-    cv.text("EN", 67, 30, 1, p["cream"], "3")
+    cv.rect(51, 29, 30, 7, p["chip"])
+    cv.rect(51, 29, 30, 1, p["uiEdge"])
+    cv.rect(51, 35, 30, 1, p["uiEdge"])
+    cv.text("PT EN", 52, 29, 1, p["cream"], "5")
+    cv.rect(66, 31, 1, 3, p["uiEdge"])
     # wall sign and doorbell
     cv.text("LF", 84, 15, 1, p["cream"], "5")
     cv.rect(86, 22, 5, 5, p["chip"])
