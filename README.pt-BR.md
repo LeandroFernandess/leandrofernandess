@@ -2,12 +2,10 @@
 
 <sub><a href="./README.md">English</a> · <b>Português (Brasil)</b></sub>
 
-<a href="https://leandro-fernandes-portfolio.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-pt-dark.svg" />
-    <img src="./assets/hero-pt.svg" alt="Cena noturna em pixel art: uma mesa com terminal mostrando código, um pequeno robô, uma caneca e uma planta sob céu estrelado e lua cheia. Leandro Fernandes, Desenvolvedor Full-Stack." width="100%" />
-  </picture>
-</a>
+<a href="https://leandro-fernandes-portfolio.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-pt-dark.svg" />
+  <img src="./assets/hero-pt.svg" alt="Cena noturna em pixel art: uma mesa com terminal mostrando código, um pequeno robô, uma caneca e uma planta sob céu estrelado e lua cheia. Leandro Fernandes, Desenvolvedor Full-Stack." width="100%" />
+</picture></a>
 
 <p>
   <img src="https://img.shields.io/badge/Fun%C3%A7%C3%A3o-Desenvolvedor%20Full--Stack-DCC49E?style=flat-square&amp;labelColor=1D2329" alt="Função: Desenvolvedor Full-Stack" />
@@ -62,19 +60,13 @@ O loop é o **[LF Engineering Framework](https://github.com/LeandroFernandess/LF
 ## Trabalhos
 
 <p align="center">
-  <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-pt-dark.svg" />
-      <img src="./assets/card-framework-pt.svg" width="47.3%" alt="LF Engineering Framework — papéis de agente, workflows, protocolos e esquemas para engenharia assistida por IA, compartilhados entre projetos." />
-    </picture>
-  </a>
-  &emsp;
-  <a href="https://engendrar-system.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-pt-dark.svg" />
-      <img src="./assets/card-engendrar-pt.svg" width="47.3%" alt="EngendrarSystem — site institucional e geração de leads com SEO por rota, consultas ao IBGE e previews 3D sob demanda." />
-    </picture>
-  </a>
+  <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-pt-dark.svg" />
+    <img src="./assets/card-framework-pt.svg" width="47.3%" alt="LF Engineering Framework — papéis de agente, workflows, protocolos e esquemas para engenharia assistida por IA, compartilhados entre projetos." />
+  </picture></a>&emsp;<a href="https://engendrar-system.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-pt-dark.svg" />
+    <img src="./assets/card-engendrar-pt.svg" width="47.3%" alt="EngendrarSystem — site institucional e geração de leads com SEO por rota, consultas ao IBGE e previews 3D sob demanda." />
+  </picture></a>
 </p>
 
 <details>
