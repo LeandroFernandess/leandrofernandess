@@ -43,19 +43,19 @@ O loop é o **[LF Engineering Framework](https://github.com/LeandroFernandess/LF
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,python,django,flask,react,nodejs,mysql,postgres,html,css&amp;perline=6&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=php,js,ts,python,django,flask,react,nodejs,mysql,postgres,html,css&amp;perline=6&amp;theme=light" alt="PHP, JavaScript, TypeScript, Python, Django, Flask, React, Node.js, MySQL, PostgreSQL, HTML, CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cpython%2Cdjango%2Cflask%2Creact%2Cnodejs%2Cmysql%2Cpostgres%2Chtml%2Ccss&amp;perline=6&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cpython%2Cdjango%2Cflask%2Creact%2Cnodejs%2Cmysql%2Cpostgres%2Chtml%2Ccss&amp;perline=6&amp;theme=light" alt="PHP, JavaScript, TypeScript, Python, Django, Flask, React, Node.js, MySQL, PostgreSQL, HTML, CSS" />
   </picture>
 </p>
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,bootstrap,tailwind,firebase,supabase,vercel&amp;perline=8&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,bootstrap,tailwind,firebase,supabase,vercel&amp;perline=8&amp;theme=light" alt="Git, GitHub, VS Code, Bootstrap, Tailwind CSS, Firebase, Supabase, Vercel" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Ctailwind%2Cfirebase%2Csupabase&amp;perline=6&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Ctailwind%2Cfirebase%2Csupabase&amp;perline=6&amp;theme=light" alt="Git, GitHub, VS Code, Tailwind CSS, Firebase, Supabase" />
   </picture>
 </p>
 
 `Core` PHP · JavaScript · TypeScript · Python · SQL / PL-SQL · Oracle  
-`Também` Django · Flask · React · Node.js · Tailwind · Firebase · Supabase  
+`Também` Django · Flask · React · Node.js · Tailwind · Bootstrap · Firebase · Supabase · Vercel  
 `IA` Claude Code · OpenCode · Antigravity · Hermes Agent — 220+ skills, 5 servidores MCP, 15 plugins  
 `Estudando` Java · C# · .NET · arquitetura, segurança e qualidade
 
@@ -101,8 +101,8 @@ O loop é o **[LF Engineering Framework](https://github.com/LeandroFernandess/LF
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues,contribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=14181C&amp;title_color=DCC49E&amp;icon_color=DCC49E&amp;text_color=EDE6D8&amp;ring_color=CDB38A" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues,contribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=F2EDE4&amp;title_color=644C29&amp;icon_color=644C29&amp;text_color=4A4640&amp;ring_color=B99C73" alt="Estatísticas do GitHub de Leandro Fernandes: estrelas, commits e pull requests" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=14181C&amp;title_color=DCC49E&amp;icon_color=DCC49E&amp;text_color=EDE6D8&amp;ring_color=CDB38A" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=F2EDE4&amp;title_color=644C29&amp;icon_color=644C29&amp;text_color=4A4640&amp;ring_color=B99C73" alt="Estatísticas do GitHub de Leandro Fernandes: estrelas, commits e pull requests" />
 </picture>
 
 </div>
