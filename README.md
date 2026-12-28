@@ -61,17 +61,18 @@ The loop is the open-source **[LF Engineering Framework](https://github.com/Lean
 
 ## Work
 
-<p>
+<p align="center">
   <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-en-dark.svg" />
-      <img src="./assets/card-framework-en.svg" width="48%" alt="LF Engineering Framework — agent roles, workflows, protocols and schemas for AI-assisted engineering, shared across projects." />
+      <img src="./assets/card-framework-en.svg" width="47.3%" alt="LF Engineering Framework — agent roles, workflows, protocols and schemas for AI-assisted engineering, shared across projects." />
     </picture>
   </a>
+  &emsp;
   <a href="https://engendrar-system.vercel.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-en-dark.svg" />
-      <img src="./assets/card-engendrar-en.svg" width="48%" alt="EngendrarSystem — corporate site and lead generation with per-route SEO, IBGE lookups and on-demand 3D previews." />
+      <img src="./assets/card-engendrar-en.svg" width="47.3%" alt="EngendrarSystem — corporate site and lead generation with per-route SEO, IBGE lookups and on-demand 3D previews." />
     </picture>
   </a>
 </p>

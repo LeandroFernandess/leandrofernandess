@@ -41,7 +41,9 @@ MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 def build(lang="en", theme="dark"):
     p = DARK if theme == "dark" else LIGHT
     steps = STEPS[lang]
-    xs = [80 + i * 156 for i in range(7)]
+    # nodes: 6 * 156 = 936 between centres; centring the row puts the first centre
+    # at (1120 - 936) / 2 = 92 (node edges at 68 and 1052, equal 68px margins).
+    xs = [92 + i * 156 for i in range(7)]
     cy = 112
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
@@ -53,19 +55,21 @@ def build(lang="en", theme="dark"):
         x1 = xs[i + 1] - 32
         out.append(f'<line x1="{x0}" y1="{cy}" x2="{x1}" y2="{cy}" stroke="{p["line"]}" stroke-width="1.5"/>')
         out.append(f'<path d="M{x1} {cy - 5.5} L{x1 + 11} {cy} L{x1} {cy + 5.5} z" fill="{p["line"]}"/>')
-    # return loop, with a gap for its label
+    # return loop, with a gap sized to its label and centred on the canvas
+    ret_label = RETURN[lang].upper()
+    gap_half = max(48, round(len(ret_label) * 8.82 / 2) + 12)
     out.append(
-        f'<path d="M{xs[6]} {cy + 25} V180 Q{xs[6]} 188 {xs[6] - 8} 188 H648" fill="none" '
+        f'<path d="M{xs[6]} {cy + 25} V180 Q{xs[6]} 188 {xs[6] - 8} 188 H{W // 2 + gap_half}" fill="none" '
         f'stroke="{p["loop"]}" stroke-width="1.5" stroke-dasharray="5 5"/>'
     )
     out.append(
-        f'<path d="M552 188 H{xs[0] + 8} Q{xs[0]} 188 {xs[0]} 180 V{cy + 39}" fill="none" '
+        f'<path d="M{W // 2 - gap_half} 188 H{xs[0] + 8} Q{xs[0]} 188 {xs[0]} 180 V{cy + 39}" fill="none" '
         f'stroke="{p["loop"]}" stroke-width="1.5" stroke-dasharray="5 5"/>'
     )
     out.append(f'<path d="M{xs[0]} {cy + 28} l-6 11 h12 z" fill="{p["loop"]}"/>')
     out.append(
         f'<text x="{W // 2}" y="192" text-anchor="middle" font-family="{MONO}" font-size="11" '
-        f'letter-spacing="2.2" fill="{p["ret"]}">{RETURN[lang].upper()}</text>'
+        f'letter-spacing="2.2" fill="{p["ret"]}">{ret_label}</text>'
     )
     # nodes
     for i, (label, hint) in enumerate(steps):

@@ -193,8 +193,11 @@ def build_hero(theme="dark", lang="en"):
     dx0, dx1 = 96, 264
     cv.rect(dx0, 88, dx1 - dx0, 2, p["deskTop"])
     cv.rect(dx0, 90, dx1 - dx0, 2, p["desk"])
-    cv.rect(dx0 + 5, 92, 6, H - 92, p["legs"])
-    cv.rect(dx1 - 11, 92, 6, H - 92, p["legs"])
+    # legs stop one pixel above the frame, with a contact shadow on the ground
+    cv.rect(dx0 + 5, 92, 6, 9, p["legs"])
+    cv.rect(dx1 - 11, 92, 6, 9, p["legs"])
+    cv.rect(dx0 + 4, 101, 8, 2, p["floorShadow"])
+    cv.rect(dx1 - 12, 101, 8, 2, p["floorShadow"])
     cv.rect(dx0 + 5, 92, 6, 1, p["deskTop"])
     cv.rect(dx1 - 11, 92, 6, 1, p["deskTop"])
 

@@ -124,22 +124,28 @@ def scene_framework(p):
     for i, col in enumerate((p["accent"], p["node"], p["panelEdge"])):
         cv.rect(px0 + 5 + i * 4, py0 + 3, 2, 2, col)
     cv.rect(px0 + pw - 12, py0 + 3, 8, 2, p["panelEdge"])
-    # loop ring
-    cx, cy, r = 75, 23, 9
+    # code lines flanking the ring so the window body reads as a terminal
+    for (lx, ly, lw) in (
+        (38, 14, 18), (38, 18, 11), (38, 22, 15), (38, 26, 9), (38, 30, 14),
+        (94, 14, 13), (94, 18, 16), (94, 22, 9), (94, 26, 14), (94, 30, 10),
+    ):
+        cv.rect(lx, ly, lw, 1, p["panelEdge"])
+    # loop ring — 11 cells radius fills the 25-cell window body evenly
+    cx, cy, r = 75, 23, 11
     for yy in range(cy - r - 1, cy + r + 2):
         for xx in range(cx - r - 1, cx + r + 2):
             d = math.hypot(xx - cx, yy - cy)
             if r - 0.6 <= d <= r + 0.6:
                 cv.put(xx, yy, p["dim"])
-    # 7 nodes
+    # 7 nodes on the ring, 3x3 so they hold at card size; 03 is the human gate
     for k in range(7):
         ang = -math.pi / 2 + k * 2 * math.pi / 7
         nx = int(round(cx + r * math.cos(ang)))
         ny = int(round(cy + r * math.sin(ang)))
         col = p["accent"] if k == 2 else p["node"]
-        cv.rect(nx - 1, ny - 1, 2, 2, col)
-    # center initials
-    cv.text("LF", cx - 6, cy - 4, 1, p["cream"], "5")
+        cv.rect(nx - 1, ny - 1, 3, 3, col)
+    # center initials, optical centre of the ring
+    cv.text("LF", cx - 5, cy - 3, 1, p["cream"], "5")
     return cv
 
 
@@ -156,8 +162,8 @@ def scene_engendrar(p):
     cv.rect(wx + ww - 12, wy + 3, 8, 2, p["winEdge"])
     # ground inside window
     cv.rect(wx + 2, wy + 27, ww - 4, 1, p["dim"])
-    # isometric building
-    f_x0, f_x1, f_y0, f_y1 = 50, 70, 14, 32
+    # isometric building — top face starts one cell below the title bar
+    f_x0, f_x1, f_y0, f_y1 = 50, 70, 15, 32
     cv.rect(f_x0, f_y0, f_x1 - f_x0, f_y1 - f_y0, p["face"])
     cv.poly([(f_x1, f_y0), (f_x1 + 9, f_y0 - 4), (f_x1 + 9, f_y1 - 4), (f_x1, f_y1)], p["faceSide"])
     cv.poly([(f_x0, f_y0), (f_x0 + 9, f_y0 - 4), (f_x1 + 9, f_y0 - 4), (f_x1, f_y0)], p["faceTop"])
@@ -180,7 +186,8 @@ def scene_engendrar(p):
 def chip_row(x, y, labels, p):
     out = []
     for label in labels:
-        w = int(len(label) * 8.8 + 24)
+        # 13.2px mono ≈ 7.95px advance + 0.4 tracking, 12px padding each side
+        w = round(len(label) * 8.35 + 24)
         out.append(rrect(x, y, w, 28, 7, p["chip"], p["chipEdge"], 1.2))
         out.append(
             f'<text x="{x + 12}" y="{y + 19}" font-family="{MONO}" font-size="13.2" '
@@ -197,12 +204,12 @@ CARDS = {
         title="LF Engineering Framework",
         desc={
             "en": [
-                "Agent roles, workflows, protocols and schemas for",
-                "AI-assisted engineering, shared across projects.",
+                "Agent roles, workflows, protocols and schemas",
+                "for AI-assisted engineering, shared across projects.",
             ],
             "pt": [
-                "Papéis de agente, workflows, protocolos e esquemas para",
-                "engenharia assistida por IA, compartilhados entre projetos.",
+                "Papéis de agente, workflows, protocolos e esquemas",
+                "para engenharia assistida por IA, entre projetos.",
             ],
         },
         chips=["11 AGENTS", "6 WORKFLOWS", "OPEN SOURCE"],
@@ -248,10 +255,10 @@ def build_card(name, lang="en", theme="dark"):
         f"<defs>{clip}</defs>",
         rrect(0.75, 0.75, CARD_W - 1.5, CARD_H - 1.5, 16, p["card"], p["border"], 1.5),
         f'<g clip-path="url(#clip-{uid})"><g transform="scale(4)">{art_svg}</g></g>',
-        # project pill
-        rrect(16, 14, 112, 27, 13.5, p["pillBg"], p["pillEdge"], 1.2),
-        f'<text x="72" y="32" text-anchor="middle" font-family="{MONO}" font-size="12.5" '
-        f'letter-spacing="1.6" fill="{p["pillText"]}">{html.escape(spec["pill"])}</text>',
+        # project pill — shares the 26px content axis with the text below
+        rrect(26, 14, 104, 27, 13.5, p["pillBg"], p["pillEdge"], 1.2),
+        f'<text x="78" y="31.5" text-anchor="middle" font-family="{MONO}" font-size="11" '
+        f'letter-spacing="0.8" fill="{p["pillText"]}">{html.escape(spec["pill"])}</text>',
         # eyebrow
         f'<text x="26" y="216" font-family="{MONO}" font-size="13.5" letter-spacing="2" '
         f'fill="{p["eyebrow"]}">{html.escape(spec["eyebrow"][lang])}</text>',
@@ -264,10 +271,11 @@ def build_card(name, lang="en", theme="dark"):
             f'<text x="26" y="{284 + i * 22}" font-size="16" fill="{p["desc"]}">{html.escape(line)}</text>'
         )
     out.append(chips)
-    cta_w = int(len(cta) * 9.4 + 30)
-    out.append(rrect(574 - cta_w, 320, cta_w, 30, 8, p["accent"], p["accent"], 1.2))
+    cta_w = round(len(cta) * 8.7 + 28)
+    # same 28px height and baseline as the chips (y 320–348)
+    out.append(rrect(574 - cta_w, 320, cta_w, 28, 8, p["accent"], p["accent"], 1.2))
     out.append(
-        f'<text x="{574 - cta_w / 2:.0f}" y="340" text-anchor="middle" font-family="{MONO}" '
+        f'<text x="{574 - cta_w / 2:.0f}" y="339" text-anchor="middle" font-family="{MONO}" '
         f'font-size="13.5" letter-spacing="0.6" fill="{p["accent_text"]}">{html.escape(cta)}</text>'
     )
     out.append("</svg>")
