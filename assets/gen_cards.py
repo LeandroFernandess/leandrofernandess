@@ -1,7 +1,7 @@
 import math, html, sys
 from gen_pixel import Canvas
 
-CARD_W, CARD_H = 600, 372
+CARD_W, CARD_H = 600, 384
 ART_W, ART_H = 150, 46
 
 SANS = "ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -24,7 +24,7 @@ LIGHT = dict(
     sky=["#F4EFE6", "#F1EADF", "#EEE6D8"], star="#8A7654", star_dim="#C4B79F",
     hill="#D9C9AE", ground="#D3C3A4", moon="#E2D1AE", moon_shade="#C6B189",
     panel="#FBF8F1", panelBar="#F1E8D8", panelEdge="#B7A88C", node="#A6946F",
-    accent="#B08A5A", accent_text="#F7F1E6", cream="#1B1F24", dim="#BFAF92",
+    accent="#8A6A41", accent_text="#F7F1E6", cream="#1B1F24", dim="#BFAF92",
     win="#FBF8F1", winBar="#EFE4D1", winEdge="#B7A88C",
     face="#C7B48C", faceSide="#94805A", faceTop="#DCC49E", faceInk="#3A2E1E",
     cta="#B08A5A", ctaText="#F7F1E6", cursor="#1B1F24",
@@ -186,12 +186,12 @@ def scene_engendrar(p):
 def chip_row(x, y, labels, p):
     out = []
     for label in labels:
-        # 13.2px mono ≈ 7.95px advance + 0.4 tracking, 12px padding each side
-        w = round(len(label) * 8.35 + 24)
+        # 14px mono ≈ 8.43px advance + 0.4 tracking, 12px padding each side
+        w = round(len(label) * 8.83 + 24)
         out.append(rrect(x, y, w, 28, 7, p["chip"], p["chipEdge"], 1.2))
         out.append(
-            f'<text x="{x + 12}" y="{y + 19}" font-family="{MONO}" font-size="13.2" '
-            f'letter-spacing="0.4" fill="{p["chipText"]}">{html.escape(label)}</text>'
+            f'<text x="{x + w / 2:.0f}" y="{y + 19}" text-anchor="middle" font-family="{MONO}" '
+            f'font-size="14" letter-spacing="0.4" fill="{p["chipText"]}">{html.escape(label)}</text>'
         )
         x += w + 8
     return x, "".join(out)
@@ -247,7 +247,8 @@ def build_card(name, lang="en", theme="dark"):
         f'<clipPath id="clip-{uid}"><path d="M16 0 H584 A16 16 0 0 1 600 16 V184 H0 V16 '
         f'A16 16 0 0 1 16 0 Z"/></clipPath>'
     )
-    chips_end, chips = chip_row(26, 320, spec["chips"], p)
+    # chip/button row sits 22px under the description, 24px above the card edge
+    chips_end, chips = chip_row(26, 332, spec["chips"], p)
     cta = spec["cta"][lang]
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_W}" height="{CARD_H}" '
@@ -255,28 +256,30 @@ def build_card(name, lang="en", theme="dark"):
         f"<defs>{clip}</defs>",
         rrect(0.75, 0.75, CARD_W - 1.5, CARD_H - 1.5, 16, p["card"], p["border"], 1.5),
         f'<g clip-path="url(#clip-{uid})"><g transform="scale(4)">{art_svg}</g></g>',
+        # the art covers the top half, so redraw the outline on top of it
+        rrect(0.75, 0.75, CARD_W - 1.5, CARD_H - 1.5, 16, "none", p["border"], 1.5),
         # project pill — shares the 26px content axis with the text below
-        rrect(26, 14, 104, 27, 13.5, p["pillBg"], p["pillEdge"], 1.2),
-        f'<text x="78" y="31.5" text-anchor="middle" font-family="{MONO}" font-size="11" '
+        rrect(26, 14, 106, 27, 13.5, p["pillBg"], p["pillEdge"], 1.2),
+        f'<text x="79" y="31.5" text-anchor="middle" font-family="{MONO}" font-size="11.5" '
         f'letter-spacing="0.8" fill="{p["pillText"]}">{html.escape(spec["pill"])}</text>',
         # eyebrow
-        f'<text x="26" y="216" font-family="{MONO}" font-size="13.5" letter-spacing="2" '
+        f'<text x="26" y="216" font-family="{MONO}" font-size="14" letter-spacing="2" '
         f'fill="{p["eyebrow"]}">{html.escape(spec["eyebrow"][lang])}</text>',
         # title
-        f'<text x="26" y="254" font-size="26" font-weight="600" fill="{p["title"]}">'
+        f'<text x="26" y="254" font-size="27" font-weight="600" fill="{p["title"]}">'
         f'{html.escape(spec["title"])}</text>',
     ]
     for i, line in enumerate(spec["desc"][lang]):
         out.append(
-            f'<text x="26" y="{284 + i * 22}" font-size="16" fill="{p["desc"]}">{html.escape(line)}</text>'
+            f'<text x="26" y="{284 + i * 22}" font-size="17" fill="{p["desc"]}">{html.escape(line)}</text>'
         )
     out.append(chips)
-    cta_w = round(len(cta) * 8.7 + 28)
-    # same 28px height and baseline as the chips (y 320–348)
-    out.append(rrect(574 - cta_w, 320, cta_w, 28, 8, p["accent"], p["accent"], 1.2))
+    cta_w = round(len(cta) * 9.0 + 28)
+    # same 28px height and baseline as the chips (y 332–360)
+    out.append(rrect(574 - cta_w, 332, cta_w, 28, 8, p["accent"], p["accent"], 1.2))
     out.append(
-        f'<text x="{574 - cta_w / 2:.0f}" y="339" text-anchor="middle" font-family="{MONO}" '
-        f'font-size="13.5" letter-spacing="0.6" fill="{p["accent_text"]}">{html.escape(cta)}</text>'
+        f'<text x="{574 - cta_w / 2:.0f}" y="351" text-anchor="middle" font-family="{MONO}" '
+        f'font-size="14" letter-spacing="0.6" fill="{p["accent_text"]}">{html.escape(cta)}</text>'
     )
     out.append("</svg>")
     return "".join(out)

@@ -143,7 +143,7 @@ def build_hero(theme="dark", lang="en"):
     cv.rect(0, 52, W, H - 52, p["sky"][2])
 
     # moon
-    mx, my, mr = 331, 44, 9
+    mx, my, mr = 340, 44, 9
     cv.ring(mx, my, mr, mr + 1, p["moon_edge"])
     cv.disc(mx, my, mr, p["moon"])
     for yy in range(my - mr, my + mr + 1):

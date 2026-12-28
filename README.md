@@ -11,10 +11,10 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-Connect-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="LinkedIn: connect" /></a>
-  <a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="Email: contact" /></a>
-  <a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="Portfolio" /></a>
-  <a href="https://github.com/LeandroFernandess?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="GitHub repositories" /></a>
+  <a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-Connect-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="LinkedIn: connect" /></a>
+  <a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="Email: contact" /></a>
+  <a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="Portfolio" /></a>
+  <a href="https://github.com/LeandroFernandess?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="GitHub repositories" /></a>
 </p>
 
 </div>

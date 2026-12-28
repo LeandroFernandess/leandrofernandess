@@ -11,10 +11,10 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-Conectar-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="LinkedIn: conectar" /></a>
-  <a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="Email: contato" /></a>
-  <a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="Portfólio" /></a>
-  <a href="https://github.com/LeandroFernandess?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-B08A5A?style=flat-square&amp;labelColor=1D2329" alt="Repositórios no GitHub" /></a>
+  <a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-Conectar-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="LinkedIn: conectar" /></a>
+  <a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="Email: contato" /></a>
+  <a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="Portfólio" /></a>
+  <a href="https://github.com/LeandroFernandess?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-8A6A41?style=flat-square&amp;labelColor=1D2329" alt="Repositórios no GitHub" /></a>
 </p>
 
 </div>
@@ -25,7 +25,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-pt-dark.svg" />
-  <img src="./assets/workflow-pt.svg" alt="Loop de sete passos: 01 Delimitar (escopo e riscos), 02 Planejar (antes do código), 03 Aprovar (decisão humana), 04 Implementar (passos pequenos), 05 Verificar (evidência fresca), 06 Revisar (código, segurança), 07 Documentar (decisões e lições) e volta ao 01 para a próxima tarefa." width="100%" />
+  <img src="./assets/workflow-pt.svg" alt="Loop de sete passos: 01 Delimitar (escopo e riscos), 02 Planejar (antes do código), 03 Aprovar (decisão humana), 04 Implementar (passos pequenos), 05 Verificar (evidência fresca), 06 Revisar (código, segurança, qa), 07 Documentar (decisões e lições) e volta ao 01 para a próxima tarefa." width="100%" />
 </picture>
 
 </div>

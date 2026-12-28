@@ -21,7 +21,7 @@ STEPS = {
         ("Aprovar", "decisão humana"),
         ("Implementar", "passos pequenos"),
         ("Verificar", "evidência fresca"),
-        ("Revisar", "código, segurança"),
+        ("Revisar", "código, segurança, qa"),
         ("Documentar", "decisões e lições"),
     ],
 }
@@ -31,7 +31,7 @@ DARK = dict(line="#3B4752", node="#11171D", ring="#4E5C69", num="#DCC49E",
             label="#EDE6D8", hint="#8F8676", accent="#DCC49E", accent_text="#14181C",
             loop="#46525E", ret="#9A9181")
 LIGHT = dict(line="#C6B89F", node="#FBF8F1", ring="#A2947B", num="#7A6039",
-             label="#1B1F24", hint="#7B6F5D", accent="#B08A5A", accent_text="#F7F1E6",
+             label="#1B1F24", hint="#7B6F5D", accent="#8A6A41", accent_text="#F7F1E6",
              loop="#B9A98D", ret="#7B6F5D")
 
 SANS = "ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -49,12 +49,14 @@ def build(lang="en", theme="dark"):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
         f'font-family="{SANS}">'
     ]
-    # connectors
+    # connectors: short of the node edge (and of the accent halo on 03)
+    radii = [31 if i == 2 else 24 for i in range(7)]
     for i in range(6):
-        x0 = xs[i] + 27
-        x1 = xs[i + 1] - 32
+        x0 = xs[i] + radii[i] + 4
+        tip = xs[i + 1] - radii[i + 1] - 6
+        x1 = tip - 11
         out.append(f'<line x1="{x0}" y1="{cy}" x2="{x1}" y2="{cy}" stroke="{p["line"]}" stroke-width="1.5"/>')
-        out.append(f'<path d="M{x1} {cy - 5.5} L{x1 + 11} {cy} L{x1} {cy + 5.5} z" fill="{p["line"]}"/>')
+        out.append(f'<path d="M{x1} {cy - 5.5} L{tip} {cy} L{x1} {cy + 5.5} z" fill="{p["line"]}"/>')
     # return loop, with a gap sized to its label and centred on the canvas
     ret_label = RETURN[lang].upper()
     gap_half = max(48, round(len(ret_label) * 8.82 / 2) + 12)
@@ -93,8 +95,8 @@ def build(lang="en", theme="dark"):
             f'fill="{p["label"]}">{label}</text>'
         )
         out.append(
-            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="11.8" '
-            f'letter-spacing="0.5" fill="{p["hint"]}">{hint.upper()}</text>'
+            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="12.2" '
+            f'letter-spacing="0.4" fill="{p["hint"]}">{hint.upper()}</text>'
         )
     out.append("</svg>")
     return "".join(out)
