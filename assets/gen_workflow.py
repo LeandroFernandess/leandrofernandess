@@ -27,12 +27,12 @@ STEPS = {
 }
 RETURN = {"en": "next task", "pt": "próxima tarefa"}
 
-DARK = dict(line="#3B4752", node="#11171D", ring="#4E5C69", num="#DCC49E",
+DARK = dict(line="#596877", node="#11171D", ring="#596877", num="#DCC49E",
             label="#EDE6D8", hint="#8F8676", accent="#DCC49E", accent_text="#14181C",
-            loop="#46525E", ret="#9A9181")
-LIGHT = dict(line="#C6B89F", node="#FBF8F1", ring="#A2947B", num="#7A6039",
-             label="#1B1F24", hint="#7B6F5D", accent="#8A6A41", accent_text="#F7F1E6",
-             loop="#B9A98D", ret="#7B6F5D")
+            loop="#5C6B7A", ret="#9A9181")
+LIGHT = dict(line="#94866D", node="#FBF8F1", ring="#94866D", num="#7A6039",
+             label="#1B1F24", hint="#7B6F5D", accent="#8A6A41", accent_text="#FFFFFF",
+             loop="#9A8C73", ret="#7B6F5D")
 
 SANS = "ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
@@ -59,6 +59,9 @@ def build(lang="en", theme="dark"):
         out.append(f'<path d="M{x1} {cy - 5.5} L{tip} {cy} L{x1} {cy + 5.5} z" fill="{p["line"]}"/>')
     # return loop, with a gap sized to its label and centred on the canvas
     ret_label = RETURN[lang].upper()
+    # PT has two long hints next to each other on the right; one step smaller keeps a
+    # readable gap there without touching the English layout.
+    hint_size = 12.2 if lang == "en" else 11.4
     gap_half = max(48, round(len(ret_label) * 8.82 / 2) + 12)
     out.append(
         f'<path d="M{xs[6]} {cy + 25} V180 Q{xs[6]} 188 {xs[6] - 8} 188 H{W // 2 + gap_half}" fill="none" '
@@ -95,7 +98,7 @@ def build(lang="en", theme="dark"):
             f'fill="{p["label"]}">{label}</text>'
         )
         out.append(
-            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="12.2" '
+            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="{hint_size}" '
             f'letter-spacing="0.4" fill="{p["hint"]}">{hint.upper()}</text>'
         )
     out.append("</svg>")

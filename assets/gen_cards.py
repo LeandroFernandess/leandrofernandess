@@ -24,7 +24,7 @@ LIGHT = dict(
     sky=["#F4EFE6", "#F1EADF", "#EEE6D8"], star="#8A7654", star_dim="#C4B79F",
     hill="#D9C9AE", ground="#D3C3A4", moon="#E2D1AE", moon_shade="#C6B189",
     panel="#FBF8F1", panelBar="#F1E8D8", panelEdge="#B7A88C", node="#A6946F",
-    accent="#8A6A41", accent_text="#F7F1E6", cream="#1B1F24", dim="#BFAF92",
+    accent="#8A6A41", accent_text="#FFFFFF", cream="#1B1F24", dim="#BFAF92",
     win="#FBF8F1", winBar="#EFE4D1", winEdge="#B7A88C",
     face="#C7B48C", faceSide="#94805A", faceTop="#DCC49E", faceInk="#3A2E1E",
     cta="#B08A5A", ctaText="#F7F1E6", cursor="#1B1F24",
