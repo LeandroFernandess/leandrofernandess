@@ -2,10 +2,7 @@
 
 <sub><b>English</b> · <a href="./README.pt-BR.md">Português (Brasil)</a></sub>
 
-<a href="https://leandro-fernandes-portfolio.vercel.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.svg" />
-  <img src="./assets/hero-en.svg" alt="Pixel-art night scene: a desk with a terminal showing code, a small robot, a mug and a plant under a starry sky and a full moon. Leandro Fernandes, Full-Stack Developer." width="100%" />
-</picture></a>
+<a href="https://leandro-fernandes-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.svg" /><img src="./assets/hero-en.svg" alt="Pixel-art night scene: a desk with a terminal showing code, a small robot, a mug and a plant under a starry sky and a full moon. Leandro Fernandes, Full-Stack Developer." width="100%" /></picture></a>
 
 <p>
   <img src="https://img.shields.io/badge/Role-Full--Stack%20Developer-DCC49E?style=flat-square&amp;labelColor=1D2329" alt="Role: Full-Stack Developer" />
@@ -60,13 +57,7 @@ The loop is the open-source **[LF Engineering Framework](https://github.com/Lean
 ## Work
 
 <p align="center">
-  <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-en-dark.svg" />
-    <img src="./assets/card-framework-en.svg" width="47.3%" alt="LF Engineering Framework — agent roles, workflows, protocols and schemas for AI-assisted engineering, shared across projects." />
-  </picture></a>&emsp;<a href="https://engendrar-system.vercel.app"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-en-dark.svg" />
-    <img src="./assets/card-engendrar-en.svg" width="47.3%" alt="EngendrarSystem — corporate site and lead generation with per-route SEO, IBGE lookups and on-demand 3D previews." />
-  </picture></a>
+  <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-en-dark.svg" /><img src="./assets/card-framework-en.svg" width="47.3%" alt="LF Engineering Framework — agent roles, workflows, protocols and schemas for AI-assisted engineering, shared across projects." /></picture></a>&emsp;<a href="https://engendrar-system.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-en-dark.svg" /><img src="./assets/card-engendrar-en.svg" width="47.3%" alt="EngendrarSystem — corporate site and lead generation with per-route SEO, IBGE lookups and on-demand 3D previews." /></picture></a>
 </p>
 
 <details>
