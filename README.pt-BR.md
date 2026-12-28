@@ -4,14 +4,23 @@
 
 <a href="https://leandro-fernandes-portfolio.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-pt-dark.svg" />
-    <img src="./assets/banner-pt.svg" alt="Banner em prancha de desenho técnico: um loop isométrico com quatro blocos de trabalho percorrendo a esteira — sistemas de ponta a ponta, planejados, construídos, verificados e documentados com agentes de IA. Leandro Fernandes, Desenvolvedor Full-Stack, Contagem, MG, Brasil." width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-pt-dark.svg" />
+    <img src="./assets/hero-pt.svg" alt="Cena noturna em pixel art: uma mesa com terminal mostrando código, um pequeno robô, uma caneca e uma planta sob céu estrelado e lua cheia. Leandro Fernandes, Desenvolvedor Full-Stack." width="100%" />
   </picture>
 </a>
 
-**Desenvolvedor Full-Stack** · Contagem, MG, Brasil
+<p>
+  <img src="https://img.shields.io/badge/Fun%C3%A7%C3%A3o-Desenvolvedor%20Full--Stack-DCC49E?style=flat-square&amp;labelColor=1D2329" alt="Função: Desenvolvedor Full-Stack" />
+  <img src="https://img.shields.io/badge/Foco-Engenharia%20assistida%20por%20IA-DCC49E?style=flat-square&amp;labelColor=1D2329" alt="Foco: engenharia assistida por IA" />
+  <img src="https://img.shields.io/badge/Base-Contagem%2C%20MG%20%C2%B7%20Brasil-DCC49E?style=flat-square&amp;labelColor=1D2329" alt="Base: Contagem, MG, Brasil" />
+</p>
 
-[Portfólio](https://leandro-fernandes-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/leandro-fernandes-951ab3189) · [Email](mailto:leandrofernandes1600@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/leandro-fernandes-951ab3189"><img src="https://img.shields.io/badge/LinkedIn-Conectar-B08A5A?style=flat-square&amp;logo=linkedin&amp;logoColor=EDE6D8&amp;labelColor=1D2329" alt="LinkedIn: conectar" /></a>
+  <a href="mailto:leandrofernandes1600@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-B08A5A?style=flat-square&amp;logo=gmail&amp;logoColor=EDE6D8&amp;labelColor=1D2329" alt="Email: contato" /></a>
+  <a href="https://leandro-fernandes-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-B08A5A?style=flat-square&amp;logo=vercel&amp;logoColor=EDE6D8&amp;labelColor=1D2329" alt="Portfólio" /></a>
+  <a href="https://github.com/LeandroFernandess?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-B08A5A?style=flat-square&amp;logo=github&amp;logoColor=EDE6D8&amp;labelColor=1D2329" alt="Repositórios no GitHub" /></a>
+</p>
 
 </div>
 
@@ -21,53 +30,85 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-pt-dark.svg" />
-  <img src="./assets/workflow-pt.svg" alt="Diagrama animado de um loop de trabalho com sete estações: 01 Delimitar (arquivos, critérios, riscos), 02 Planejar (escrito antes do código), 03 Aprovar (decisão humana), 04 Implementar (passos pequenos, testes primeiro), 05 Verificar (evidência fresca), 06 Revisar (código, segurança, QA) e 07 Documentar (decisões, lições), voltando a 01 para a próxima tarefa." width="100%" />
+  <img src="./assets/workflow-pt.svg" alt="Loop de sete passos: 01 Delimitar (escopo e riscos), 02 Planejar (antes do código), 03 Aprovar (decisão humana), 04 Implementar (passos pequenos), 05 Verificar (evidência fresca), 06 Revisar (código, segurança), 07 Documentar (decisões e lições) e volta ao 01 para a próxima tarefa." width="100%" />
 </picture>
 
 </div>
 
-Sou desenvolvedor full-stack na **CNH Industrial**, construindo sistemas internos do dado no Oracle à interface. Agentes de IA fazem a maior parte da digitação; eu fico com o escopo, as decisões e a evidência.
+Construo sistemas de ponta a ponta — dado, API, interface. Agentes de IA fazem a maior parte da digitação; eu fico com o escopo, o plano e a evidência.
 
-Cada tarefa roda o mesmo loop: **delimitar** a mudança, **planejar** arquivos, critérios e riscos, **aprovar** o plano, **implementar** em passos pequenos e testados, **verificar** com evidência fresca, **revisar** código e segurança e **documentar** decisões e lições para a próxima tarefa. Nada é considerado concluído porque um agente disse que está.
+O loop é o **[LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)**, open source — 11 papéis de agente, 6 workflows e 9 esquemas — e roda igual em todo projeto. Cada repositório guarda a própria documentação junto do código: README, arquitetura, ADRs, PRD e registros de decisão.
 
-O loop é o **[LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)**: 11 papéis de agente, 6 workflows, 6 protocolos e 9 esquemas que mantêm planejamento, arquitetura, revisão e documentação consistentes entre projetos. Cada projeto consome o framework em modo somente leitura — as próprias decisões e o histórico ficam no repositório dele, junto do código.
+## Stack
 
-## O que eu uso
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,js,ts,python,django,flask,react,nodejs,mysql,postgres,html,css&amp;perline=6&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=php,js,ts,python,django,flask,react,nodejs,mysql,postgres,html,css&amp;perline=6&amp;theme=light" alt="PHP, JavaScript, TypeScript, Python, Django, Flask, React, Node.js, MySQL, PostgreSQL, HTML, CSS" />
+  </picture>
+</p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,bootstrap,tailwind,firebase,supabase,vercel&amp;perline=8&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,bootstrap,tailwind,firebase,supabase,vercel&amp;perline=8&amp;theme=light" alt="Git, GitHub, VS Code, Bootstrap, Tailwind CSS, Firebase, Supabase, Vercel" />
+  </picture>
+</p>
 
-**Engenharia com IA** — Claude Code · OpenCode · Antigravity · Hermes Agent — 11 agentes, 224 skills, 5 servidores MCP e 15 plugins no LF Engineering Framework.
+`Core` PHP · JavaScript · TypeScript · Python · SQL / PL-SQL · Oracle  
+`Também` Django · Flask · React · Node.js · Tailwind · Firebase · Supabase  
+`IA` Claude Code · OpenCode · Antigravity · Hermes Agent — 220+ skills, 5 servidores MCP, 15 plugins  
+`Estudando` Java · C# · .NET · arquitetura, segurança e qualidade
 
-**Principal** — PHP · JavaScript · SQL / PL/SQL · Oracle · Python · Django · Flask · HTML5 · CSS3 · Bootstrap · Git
+## Trabalhos
 
-**Também trabalho com** — TypeScript · React · Node.js · Express · Tailwind CSS · Three.js · GSAP · Firebase · Supabase · MySQL · PostgreSQL · Vercel
+<p>
+  <a href="https://github.com/LeandroFernandess/LF-Engineering-Framework">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-framework-pt-dark.svg" />
+      <img src="./assets/card-framework-pt.svg" width="48%" alt="LF Engineering Framework — papéis de agente, workflows, protocolos e esquemas para engenharia assistida por IA, compartilhados entre projetos." />
+    </picture>
+  </a>
+  <a href="https://engendrar-system.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-engendrar-pt-dark.svg" />
+      <img src="./assets/card-engendrar-pt.svg" width="48%" alt="EngendrarSystem — site institucional e geração de leads com SEO por rota, consultas ao IBGE e previews 3D sob demanda." />
+    </picture>
+  </a>
+</p>
 
-**Estudando** — Java · C# · .NET · arquitetura, segurança e qualidade de software
+<details>
+<summary><b>LF Engineering Framework</b> — por dentro</summary>
 
-**Documentação** — cada projeto traz README, arquitetura, ADRs, PRD e registros de decisão no próprio repositório.
+- 11 papéis de agente, 6 workflows, 6 protocolos e 9 esquemas
+- modelo de projeto e scripts de bootstrap para macOS/Linux e Windows
+- adaptadores para Claude Code, Codex, Gemini e OpenCode
 
-## Projetos em destaque
+</details>
 
-- **[LF Engineering Framework](https://github.com/LeandroFernandess/LF-Engineering-Framework)** `Python` — o framework neutro por trás do loop: papéis de agente, workflows, protocolos, esquemas e modelos de projeto.
-- **[EngendrarSystem](https://github.com/LeandroFernandess/EngendrarSystem) · [site](https://engendrar-system.vercel.app)** `TypeScript · React · Three.js` — site institucional e geração de leads da Engendrar, com SEO renderizado por rota, consultas ao IBGE e previews 3D sob demanda.
-- **[LF-System](https://github.com/LeandroFernandess/LF-System)** `React · TypeScript · Three.js` — um quarto 3D bilíngue para explorar como o framework se organiza.
-- **[SIGP v2](https://github.com/LeandroFernandess/SIGP_V2)** `JavaScript · Firebase` — espaço de gestão pessoal para finanças, notas, documentos, treinos e exames, com isolamento de dados por usuário.
+<details>
+<summary><b>EngendrarSystem</b> — por dentro</summary>
 
-## Atividade no GitHub
+- servidor Express + TypeScript que renderiza o shell HTML com SEO por rota; React 19, Vite e Tailwind no front
+- formulário de leads com regras de CNPJ e telefone, estados e cidades pela API do IBGE, envio por e-mail
+- previews 3D dos projetos sob demanda com Three.js e Draco; sem banco de dados
+
+</details>
+
+<sub>Mais: [LF-System](https://github.com/LeandroFernandess/LF-System) · [SIGP v2](https://github.com/LeandroFernandess/SIGP_V2) · [todos os repositórios](https://github.com/LeandroFernandess?tab=repositories)</sub>
+
+## Atividade
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&show_icons=true&hide_border=true&hide=issues,contribs&include_all_commits=true&count_private=true&bg_color=14181C&title_color=DCC49E&icon_color=DCC49E&text_color=EDE6D8&ring_color=CDB38A" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&show_icons=true&hide_border=true&hide=issues,contribs&include_all_commits=true&count_private=true&bg_color=F2EDE4&title_color=644C29&icon_color=644C29&text_color=4A4640&ring_color=B99C73" alt="Estatísticas do GitHub de Leandro Fernandes: estrelas, commits e pull requests" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues,contribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=14181C&amp;title_color=DCC49E&amp;icon_color=DCC49E&amp;text_color=EDE6D8&amp;ring_color=CDB38A" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=LeandroFernandess&amp;show_icons=true&amp;hide_border=true&amp;hide=issues,contribs&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=F2EDE4&amp;title_color=644C29&amp;icon_color=644C29&amp;text_color=4A4640&amp;ring_color=B99C73" alt="Estatísticas do GitHub de Leandro Fernandes: estrelas, commits e pull requests" />
 </picture>
 
 </div>
 
-## Vamos conversar
-
 <div align="center">
 
-Aberto a conexões e conversas sobre backend, automação e engenharia de software assistida por IA.
-
-[Portfólio](https://leandro-fernandes-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/leandro-fernandes-951ab3189) · [Email](mailto:leandrofernandes1600@gmail.com)
+<sub>Aberto a conversas sobre backend, automação e engenharia de software assistida por IA.</sub>
 
 </div>

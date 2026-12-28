@@ -1,0 +1,98 @@
+"""Static workflow loop diagram (SVG): 7 stations, one loop.
+
+Writes workflow-{en,pt}{,-dark}.svg
+"""
+
+W, H = 1120, 224
+
+STEPS = {
+    "en": [
+        ("Scope", "files, rules, risks"),
+        ("Plan", "before code"),
+        ("Approve", "human gate"),
+        ("Implement", "small steps"),
+        ("Verify", "fresh evidence"),
+        ("Review", "code, security, qa"),
+        ("Document", "decisions, lessons"),
+    ],
+    "pt": [
+        ("Delimitar", "escopo e riscos"),
+        ("Planejar", "antes do código"),
+        ("Aprovar", "decisão humana"),
+        ("Implementar", "passos pequenos"),
+        ("Verificar", "evidência fresca"),
+        ("Revisar", "código, segurança"),
+        ("Documentar", "decisões e lições"),
+    ],
+}
+RETURN = {"en": "next task", "pt": "próxima tarefa"}
+
+DARK = dict(line="#3B4752", node="#11171D", ring="#4E5C69", num="#DCC49E",
+            label="#EDE6D8", hint="#8F8676", accent="#DCC49E", accent_text="#14181C",
+            loop="#46525E", ret="#9A9181")
+LIGHT = dict(line="#C6B89F", node="#FBF8F1", ring="#A2947B", num="#7A6039",
+             label="#1B1F24", hint="#7B6F5D", accent="#B08A5A", accent_text="#F7F1E6",
+             loop="#B9A98D", ret="#7B6F5D")
+
+SANS = "ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
+MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+
+
+def build(lang="en", theme="dark"):
+    p = DARK if theme == "dark" else LIGHT
+    steps = STEPS[lang]
+    xs = [80 + i * 156 for i in range(7)]
+    cy = 112
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+        f'font-family="{SANS}">'
+    ]
+    # connectors
+    for i in range(6):
+        x0 = xs[i] + 27
+        x1 = xs[i + 1] - 32
+        out.append(f'<line x1="{x0}" y1="{cy}" x2="{x1}" y2="{cy}" stroke="{p["line"]}" stroke-width="1.5"/>')
+        out.append(f'<path d="M{x1} {cy - 5.5} L{x1 + 11} {cy} L{x1} {cy + 5.5} z" fill="{p["line"]}"/>')
+    # return loop, with a gap for its label
+    out.append(
+        f'<path d="M{xs[6]} {cy + 25} V180 Q{xs[6]} 188 {xs[6] - 8} 188 H648" fill="none" '
+        f'stroke="{p["loop"]}" stroke-width="1.5" stroke-dasharray="5 5"/>'
+    )
+    out.append(
+        f'<path d="M552 188 H{xs[0] + 8} Q{xs[0]} 188 {xs[0]} 180 V{cy + 39}" fill="none" '
+        f'stroke="{p["loop"]}" stroke-width="1.5" stroke-dasharray="5 5"/>'
+    )
+    out.append(f'<path d="M{xs[0]} {cy + 28} l-6 11 h12 z" fill="{p["loop"]}"/>')
+    out.append(
+        f'<text x="{W // 2}" y="192" text-anchor="middle" font-family="{MONO}" font-size="11" '
+        f'letter-spacing="2.2" fill="{p["ret"]}">{RETURN[lang].upper()}</text>'
+    )
+    # nodes
+    for i, (label, hint) in enumerate(steps):
+        x = xs[i]
+        accent = i == 2
+        fill = p["accent"] if accent else p["node"]
+        stroke = p["accent"] if accent else p["ring"]
+        num_color = p["accent_text"] if accent else p["num"]
+        if accent:
+            out.append(
+                f'<circle cx="{x}" cy="{cy}" r="31" fill="none" stroke="{p["accent"]}" '
+                f'stroke-width="1" opacity="0.55"/>'
+            )
+        out.append(f'<circle cx="{x}" cy="{cy}" r="24" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>')
+        out.append(
+            f'<text x="{x}" y="{cy + 5}" text-anchor="middle" font-family="{MONO}" font-size="14" '
+            f'font-weight="600" fill="{num_color}">{i + 1:02d}</text>'
+        )
+        out.append(
+            f'<text x="{x}" y="66" text-anchor="middle" font-size="18" font-weight="600" '
+            f'fill="{p["label"]}">{label}</text>'
+        )
+        out.append(
+            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="11" '
+            f'letter-spacing="0.6" fill="{p["hint"]}">{hint.upper()}</text>'
+        )
+    out.append("</svg>")
+    return "".join(out)
+
+
