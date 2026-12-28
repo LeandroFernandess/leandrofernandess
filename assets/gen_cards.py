@@ -16,8 +16,8 @@ DARK = dict(
     face="#C7B48C", faceSide="#94805A", faceTop="#DCC49E", faceInk="#1B1F22",
     cta="#DCC49E", ctaText="#14181C", cursor="#EDE6D8",
     card="#151B21", border="#2A333C", eyebrow="#C9A066", title="#EDE6D8",
-    desc="#A39B8C", chip="#1D242B", chipEdge="#35404B", chipText="#D6CCB7",
-    ctaTextLink="#DCC49E", pillBg="#0E141A", pillEdge="#3C4854", pillText="#EDE6D8",
+    desc="#B4AB99", chip="#1D242B", chipEdge="#35404B", chipText="#D6CCB7",
+    ctaTextLink="#DCC49E", pillBg="#0B1015", pillEdge="#46535F", pillText="#F0E9DA",
 )
 
 LIGHT = dict(
@@ -29,8 +29,8 @@ LIGHT = dict(
     face="#C7B48C", faceSide="#94805A", faceTop="#DCC49E", faceInk="#3A2E1E",
     cta="#B08A5A", ctaText="#F7F1E6", cursor="#1B1F24",
     card="#FBF8F1", border="#D9CDB7", eyebrow="#775C36", title="#1B1F24",
-    desc="#5F5648", chip="#F2EBDD", chipEdge="#D5C6AB", chipText="#3C342A",
-    ctaTextLink="#7A6039", pillBg="#F2EBDD", pillEdge="#CBBBA0", pillText="#3B3227",
+    desc="#544A3D", chip="#F2EBDD", chipEdge="#D5C6AB", chipText="#3C342A",
+    ctaTextLink="#7A6039", pillBg="#F4EDDF", pillEdge="#C4B398", pillText="#2E271E",
 )
 
 
@@ -91,12 +91,15 @@ def hill(cv, base, amp, period, phase, color):
 
 
 def cursor_arrow(cv, x, y, p):
-    shape = ["#...", "##..", "###.", "####", "#.##", "..##"]
-    for dy, row in enumerate(shape):
-        for dx, ch in enumerate(row):
-            if ch == "#":
-                cv.put(x + dx + 1, y + dy + 1, p["win"])
-                cv.put(x + dx, y + dy, p["cursor"])
+    shape = ["#....", "##...", "###..", "####.", "#####", "##...", "#.#.."]
+    filled = {(dx, dy) for dy, row in enumerate(shape) for dx, ch in enumerate(row) if ch == "#"}
+    for (dx, dy) in filled:
+        for ox, oy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            k = (dx + ox, dy + oy)
+            if k not in filled:
+                cv.put(x + k[0], y + k[1], p["win"])
+    for (dx, dy) in filled:
+        cv.put(x + dx, y + dy, p["cursor"])
 
 
 def rounded_panel(cv, x, y, w, h, fill, edge, r=2):
@@ -167,20 +170,21 @@ def scene_engendrar(p):
     # door
     cv.rect(f_x0 + 8, f_y1 - 5, 4, 5, p["faceInk"])
     # cta button inside the window
-    rounded_panel(cv, wx + 52, wy + 15, 20, 7, p["cta"], p["cta"], 1)
-    cv.rect(wx + 56, wy + 17, 12, 1, p["ctaText"])
-    cv.rect(wx + 60, wy + 19, 4, 1, p["ctaText"])
+    rounded_panel(cv, wx + 46, wy + 12, 24, 9, p["cta"], p["cta"], 1)
+    cv.rect(wx + 50, wy + 15, 14, 1, p["ctaText"])
+    cv.rect(wx + 50, wy + 18, 9, 1, p["ctaText"])
+    cursor_arrow(cv, wx + 64, wy + 19, p)
     return cv
 
 
 def chip_row(x, y, labels, p):
     out = []
     for label in labels:
-        w = int(len(label) * 8.4 + 22)
+        w = int(len(label) * 8.8 + 24)
         out.append(rrect(x, y, w, 28, 7, p["chip"], p["chipEdge"], 1.2))
         out.append(
-            f'<text x="{x + 12}" y="{y + 19}" font-family="{MONO}" font-size="12.5" '
-            f'letter-spacing="0.8" fill="{p["chipText"]}">{html.escape(label)}</text>'
+            f'<text x="{x + 12}" y="{y + 19}" font-family="{MONO}" font-size="13.2" '
+            f'letter-spacing="0.4" fill="{p["chipText"]}">{html.escape(label)}</text>'
         )
         x += w + 8
     return x, "".join(out)
@@ -246,10 +250,10 @@ def build_card(name, lang="en", theme="dark"):
         f'<g clip-path="url(#clip-{uid})"><g transform="scale(4)">{art_svg}</g></g>',
         # project pill
         rrect(16, 14, 112, 27, 13.5, p["pillBg"], p["pillEdge"], 1.2),
-        f'<text x="72" y="32" text-anchor="middle" font-family="{MONO}" font-size="12" '
+        f'<text x="72" y="32" text-anchor="middle" font-family="{MONO}" font-size="12.5" '
         f'letter-spacing="1.6" fill="{p["pillText"]}">{html.escape(spec["pill"])}</text>',
         # eyebrow
-        f'<text x="26" y="216" font-family="{MONO}" font-size="13" letter-spacing="2" '
+        f'<text x="26" y="216" font-family="{MONO}" font-size="13.5" letter-spacing="2" '
         f'fill="{p["eyebrow"]}">{html.escape(spec["eyebrow"][lang])}</text>',
         # title
         f'<text x="26" y="254" font-size="26" font-weight="600" fill="{p["title"]}">'

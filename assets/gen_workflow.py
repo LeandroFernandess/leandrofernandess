@@ -81,16 +81,16 @@ def build(lang="en", theme="dark"):
             )
         out.append(f'<circle cx="{x}" cy="{cy}" r="24" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>')
         out.append(
-            f'<text x="{x}" y="{cy + 5}" text-anchor="middle" font-family="{MONO}" font-size="14" '
+            f'<text x="{x}" y="{cy + 5}" text-anchor="middle" font-family="{MONO}" font-size="14.5" '
             f'font-weight="600" fill="{num_color}">{i + 1:02d}</text>'
         )
         out.append(
-            f'<text x="{x}" y="66" text-anchor="middle" font-size="18" font-weight="600" '
+            f'<text x="{x}" y="66" text-anchor="middle" font-size="18.5" font-weight="600" '
             f'fill="{p["label"]}">{label}</text>'
         )
         out.append(
-            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="11" '
-            f'letter-spacing="0.6" fill="{p["hint"]}">{hint.upper()}</text>'
+            f'<text x="{x}" y="44" text-anchor="middle" font-family="{MONO}" font-size="11.8" '
+            f'letter-spacing="0.5" fill="{p["hint"]}">{hint.upper()}</text>'
         )
     out.append("</svg>")
     return "".join(out)
