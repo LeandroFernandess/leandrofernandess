@@ -43,7 +43,7 @@ const leandro = {
 </td>
 <td width="42%" align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about.svg" alt="Mesa de trabalho em pixel art à noite: um pequeno robô, um monitor mostrando o ciclo de sete etapas, uma caneca e uma planta sob a lua cheia." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about.svg" alt="Pixel art: uma janela à noite sobre uma cidade com janelas acesas e lua crescente; no parapeito, uma pilha de livros e um gato olhando a cidade." width="100%"></picture>
 
 </td>
 </tr>
@@ -171,4 +171,4 @@ Toda tarefa roda o mesmo ciclo — **escopo → plano → aprovação → implem
   <i>Aberto a conversas sobre backend, automação e engenharia assistida por IA.</i>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer.svg" alt="Horizonte em pixel art: um pequeno robô, um monitor, uma caneca e uma planta sobre a mesa sob a lua cheia." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer.svg" alt="Pixel art: um farol num penhasco varrendo o mar com um feixe de luz, e um pequeno veleiro perto do horizonte." width="100%"></picture></p>

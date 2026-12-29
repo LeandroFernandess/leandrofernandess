@@ -150,16 +150,8 @@ class Canvas:
         gw = 5 if font == "5" else 3
         return len(s) * (gw + 1) * scale - scale
 
-    def svg(self, scale=4, css="", extra="", bg=None):
-        vb_w, vb_h = self.w, self.h
-        out = [
-            f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w * scale}" height="{self.h * scale}" '
-            f'viewBox="0 0 {vb_w} {vb_h}" shape-rendering="crispEdges">'
-        ]
-        if css:
-            out.append(f"<style>{css}</style>")
-        if bg:
-            out.append(f'<rect width="{vb_w}" height="{vb_h}" fill="{bg}"/>')
+    def rects(self):
+        """Merge horizontal runs that repeat on consecutive rows into rects."""
         active = {}
         merged = []
         for yy in range(self.h):
@@ -186,8 +178,22 @@ class Canvas:
         for key, y0 in active.items():
             merged.append((key[0], y0, key[1] - key[0], self.h - y0, key[2]))
         merged.sort(key=lambda r: (r[1], r[0]))
-        for (x, y, w, h, c) in merged:
-            out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>')
+        return "".join(
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"/>'
+            for (x, y, w, h, c) in merged
+        )
+
+    def svg(self, scale=4, css="", extra="", bg=None):
+        vb_w, vb_h = self.w, self.h
+        out = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w * scale}" height="{self.h * scale}" '
+            f'viewBox="0 0 {vb_w} {vb_h}" shape-rendering="crispEdges">'
+        ]
+        if css:
+            out.append(f"<style>{css}</style>")
+        if bg:
+            out.append(f'<rect width="{vb_w}" height="{vb_h}" fill="{bg}"/>')
+        out.append(self.rects())
         if extra:
             out.append(extra)
         out.append("</svg>")

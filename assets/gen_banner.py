@@ -50,18 +50,22 @@ COPY = {
 KEYS = ["i", "build", "with", "agents"]
 
 
-def keycap(x, y, w, h, word, colors, mono):
+def keycap(x, y, w, h, word, colors, mono, cls=None):
     base, side, text = colors
     out = []
     out.append(f'<rect x="{x}" y="{y + 5}" width="{w}" height="{h}" rx="9" fill="{side}"/>')
-    out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" fill="{base}"/>')
-    out.append(
+    body = [
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" fill="{base}"/>',
         f'<rect x="{x + 7}" y="{y + 3.5}" width="{w - 14}" height="1.6" rx="0.8" '
-        f'fill="#FFFFFF" opacity="0.22"/>'
-    )
+        f'fill="#FFFFFF" opacity="0.22"/>',
+    ]
     tw = mono.width(word, 23)
     d, _ = mono.path(word, 23, x + (w - tw) / 2, y + 29.2)
-    out.append(f'<path d="{d}" fill="{text}"/>')
+    body.append(f'<path d="{d}" fill="{text}"/>')
+    if cls:
+        out.append(f'<g class="{cls}">' + "".join(body) + "</g>")
+    else:
+        out.append("".join(body))
     return "".join(out)
 
 
@@ -72,9 +76,25 @@ def build_banner(theme="light", lang="en"):
     mono = face("mono")
     script = face("script")
 
+    # keycap press timeline: each key dips just before its screen line appears
+    press = [0.65, 1.55, 2.45, 3.35]
+    css = []
+    for i, t in enumerate(press):
+        t0 = (t - 0.12) / 9.0 * 100
+        t1 = (t + 0.02) / 9.0 * 100
+        t2 = (t + 0.22) / 9.0 * 100
+        t3 = (t + 0.32) / 9.0 * 100
+        css.append(
+            f"@keyframes kc{i}{{0%,{t0:.2f}%{{transform:translateY(0)}}"
+            f"{t1:.2f}%,{t2:.2f}%{{transform:translateY(3px)}}"
+            f"{t3:.2f}%,100%{{transform:translateY(0)}}}}"
+        )
+        css.append(f".kc{i}{{animation:kc{i} 9s steps(1,end) infinite}}")
+
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
         f'viewBox="0 0 {W} {H}">',
+        "<style>" + "".join(css) + "</style>",
         f'<rect width="{W}" height="{H}" fill="{p["paper"]}"/>',
     ]
 
@@ -100,9 +120,9 @@ def build_banner(theme="light", lang="en"):
     colors = [p["key"], p["cyan"], p["key"], p["sand"]]
     y = 174
     kh, gap = 42, 9
-    for word, col in zip(KEYS, colors):
+    for i, (word, col) in enumerate(zip(KEYS, colors)):
         kw = max(92, mono.width(word, 23) + 42)
-        out.append(keycap(X0, y, kw, kh, word, col, mono))
+        out.append(keycap(X0, y, kw, kh, word, col, mono, cls=f"kc{i}"))
         y += kh + gap
 
     # role bullets

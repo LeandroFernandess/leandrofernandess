@@ -43,7 +43,7 @@ const leandro = {
 </td>
 <td width="42%" align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about.svg" alt="Pixel-art night desk: a small robot, a monitor showing the seven-step workflow loop, a mug and a plant under a full moon." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"><img src="./assets/about.svg" alt="Pixel-art: a window at night over a city skyline with lit windows and a crescent moon; on the sill, a stack of books and a cat watching the city." width="100%"></picture>
 
 </td>
 </tr>
@@ -171,4 +171,4 @@ Every task runs the same loop — **scope → plan → approve → implement →
   <i>Open to conversations about backend, automation and AI-assisted engineering.</i>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer.svg" alt="Pixel-art closing horizon: a small robot, a monitor, a mug and a plant on a desk under a full moon." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer.svg" alt="Pixel-art: a lighthouse on a cliff sweeping a beam across the sea, a small sailboat near the horizon." width="100%"></picture></p>
